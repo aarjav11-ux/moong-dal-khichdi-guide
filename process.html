@@ -1370,7 +1370,14 @@
     details.embed-drawer[open] summary { margin-bottom: 8px; }
     body.compact-videos .step-media-row { display: none; }
     @media (max-width: 860px) { .step-media-row { grid-template-columns: 1fr; } }
-  </style>
+  
+    /* no copied media: emoji tiles + YouTube clip only */
+    span.item-thumb { display:flex; align-items:center; justify-content:center; font-size:1.75rem; cursor:default; background:var(--saffron-soft); }
+    span.item-thumb:hover { transform:none; }
+    .hero-photo-wrap { cursor:default; }
+    .step-media-row, .lane .step-media-row { grid-template-columns:minmax(0,1fr); max-width:560px; }
+    .no-embed { background:var(--bg-subtle); border:1px solid var(--border); border-radius:12px; padding:14px; font-size:.9rem; }
+</style>
 </head>
 <body>
 
@@ -1428,13 +1435,10 @@
           <p class="hero-sub" style="margin-bottom:0;">
             Every ingredient (saamagri), kitchen tool (bartan), prep step (pehle se taiyari), parallel step, and tiny cooking action from
             <a href="https://www.youtube.com/watch?v=5hIYdnIerJg" target="_blank" rel="noopener">Shri Mahalakshami Kitchen — Simple and Tasty Dal Khichadi Recipe (3:20)</a>.
-            Written in simple English with Hindi words in brackets. Every step shows a real moving video clip (GIF) plus a 1-click Play on YouTube button.
+            Written in simple English with Hindi words in brackets. Every step has a button that opens that second on YouTube.
           </p>
         </div>
-        <div class="hero-photo-wrap" data-zoom="media/hero_dish.jpg" data-caption="Finished Simple & Tasty Moong Dal Khichdi (video frame @ 0:00)">
-          <img src="media/hero_dish.jpg" alt="Finished Moong Dal Khichdi garnished with fresh coriander leaves" />
-          <span class="hero-photo-cap">Real Frame · Finished Dish</span>
-        </div>
+        <div class="hero-photo-wrap"><img src="media/hero.svg" alt="Drawing of Moong Dal Khichdi" /><span class="hero-photo-cap">Drawing, not a photo</span></div>
       </div>
       <!-- Interactive Serving-Size / Proportions Scaler -->
       <div class="serving-bar" id="serving-bar" role="region" aria-label="Select number of people to scale recipe proportions">
@@ -1500,7 +1504,7 @@
       </div>
 
       <div class="note-box">
-        <strong>Measurement Note from Frame Analysis:</strong> The video's captions &amp; description write <code>TBPS</code> for spices &amp; salt, while visually the cook scoops with a small Indian spice-box spoon / salt spoon (closer to <strong>½–1 tsp</strong>). Both the exact video label and the visual spoon cue are noted below so you can adjust salt and spice to taste. Items tagged <span class="tag-visual">Visual Only</span> appear in the video frames even though they were omitted from the YouTube description.
+        <strong>Measurement Note from Frame Analysis:</strong> The video's captions &amp; description write <code>TBPS</code> for spices &amp; salt, while visually the cook scoops with a small Indian spice-box spoon / salt spoon (closer to <strong>½–1 tsp</strong>). Both the exact video label and the visual spoon cue are noted below so you can adjust salt and spice to taste. Items tagged <span class="tag-visual">Visual Only</span> are seen in the video even though they were omitted from the YouTube description.
       </div>
 
       <div class="group-grid">
@@ -1511,7 +1515,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-rice" />
-                <img class="item-thumb" src="media/ing_rice.jpg" alt="White rice — 1 cup (video frame @ 0:06)" loading="lazy" data-zoom="media/ing_rice.jpg" data-caption="White rice — 1 cup (video frame @ 0:06)" />
+                <span class="item-thumb" role="img" aria-label="White rice — 1 cup">🍚</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">White Rice (Chawal / चावल)</span>
@@ -1524,7 +1528,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-dal" />
-                <img class="item-thumb" src="media/ing_dal.jpg" alt="Yellow moong dal — 1/2 cup (video frame @ 0:10)" loading="lazy" data-zoom="media/ing_dal.jpg" data-caption="Yellow moong dal — 1/2 cup (video frame @ 0:10)" />
+                <span class="item-thumb" role="img" aria-label="Yellow moong dal — 1/2 cup">🫘</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Yellow Moong Dal (Peeli Moong Dal / पीली मूंग दाल)</span>
@@ -1537,7 +1541,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-water" />
-                <img class="item-thumb" src="media/ing_water.jpg" alt="Pouring cooking water (video frame @ 1:34)" loading="lazy" data-zoom="media/ing_water.jpg" data-caption="Pouring cooking water (video frame @ 1:34)" />
+                <span class="item-thumb" role="img" aria-label="Pouring cooking water">💧</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Water (Paani / पानी) <span class="tag-visual">Visual Only</span></span>
@@ -1557,7 +1561,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-oil" />
-                <img class="item-thumb" src="media/ing_oil.jpg" alt="Cooking oil — 3 tbsp in bowl (video frame @ 0:34)" loading="lazy" data-zoom="media/ing_oil.jpg" data-caption="Cooking oil — 3 tbsp in bowl (video frame @ 0:34)" />
+                <span class="item-thumb" role="img" aria-label="Cooking oil — 3 tbsp in bowl">🫙</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Cooking Oil (Tel / तेल)</span>
@@ -1570,7 +1574,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-mustard" />
-                <img class="item-thumb" src="media/ing_mustard.jpg" alt="Mustard seeds / rai (video frame @ 0:42)" loading="lazy" data-zoom="media/ing_mustard.jpg" data-caption="Mustard seeds / rai (video frame @ 0:42)" />
+                <span class="item-thumb" role="img" aria-label="Mustard seeds / rai">🫙</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Mustard Seeds (Rai / राई)</span>
@@ -1583,7 +1587,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-jeera" />
-                <img class="item-thumb" src="media/ing_jeera.jpg" alt="Cumin / jeera seeds sizzling (video frame @ 0:48)" loading="lazy" data-zoom="media/ing_jeera.jpg" data-caption="Cumin / jeera seeds sizzling (video frame @ 0:48)" />
+                <span class="item-thumb" role="img" aria-label="Cumin / jeera seeds sizzling">🫙</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Cumin Seeds (Jeera / जीरा)</span>
@@ -1596,7 +1600,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-garlic" />
-                <img class="item-thumb" src="media/ing_garlic.jpg" alt="Crushed/minced garlic — 1 tbsp (video frame @ 0:53)" loading="lazy" data-zoom="media/ing_garlic.jpg" data-caption="Crushed/minced garlic — 1 tbsp (video frame @ 0:53)" />
+                <span class="item-thumb" role="img" aria-label="Crushed/minced garlic — 1 tbsp">🧄</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Garlic (Lehsun / लहसुन — peeled &amp; crushed)</span>
@@ -1609,7 +1613,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-greenchili" />
-                <img class="item-thumb" src="media/ing_greenchili.jpg" alt="2 chopped green chilies in bowl (video frame @ 0:55)" loading="lazy" data-zoom="media/ing_greenchili.jpg" data-caption="2 chopped green chilies in bowl (video frame @ 0:55)" />
+                <span class="item-thumb" role="img" aria-label="2 chopped green chilies in bowl">🌶️</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Green Chilies (Hari Mirch / हरी मिर्च) <span class="tag-visual">Visual Only</span></span>
@@ -1622,7 +1626,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-curryleaves" />
-                <img class="item-thumb" src="media/ing_curryleaves.jpg" alt="5–10 fresh curry leaves in bowl (video frame @ 0:58)" loading="lazy" data-zoom="media/ing_curryleaves.jpg" data-caption="5–10 fresh curry leaves in bowl (video frame @ 0:58)" />
+                <span class="item-thumb" role="img" aria-label="5–10 fresh curry leaves in bowl">🌿</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Fresh Curry Leaves (Kadi Patta / कड़ी पत्ता)</span>
@@ -1635,7 +1639,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-tomato" />
-                <img class="item-thumb" src="media/ing_tomato.jpg" alt="1 finely chopped tomato (video frame @ 1:07)" loading="lazy" data-zoom="media/ing_tomato.jpg" data-caption="1 finely chopped tomato (video frame @ 1:07)" />
+                <span class="item-thumb" role="img" aria-label="1 finely chopped tomato">🍅</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Tomato (Tamatar / टमाटर — small pieces)</span>
@@ -1655,7 +1659,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-salt" />
-                <img class="item-thumb" src="media/ing_salt.jpg" alt="Salt on small blue spoon (video frame @ 1:49)" loading="lazy" data-zoom="media/ing_salt.jpg" data-caption="Salt on small blue spoon (video frame @ 1:49)" />
+                <span class="item-thumb" role="img" aria-label="Salt on small blue spoon">🧂</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Salt (Namak / नमक)</span>
@@ -1668,7 +1672,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-turmeric" />
-                <img class="item-thumb" src="media/ing_turmeric.jpg" alt="Turmeric powder / haldi (video frame @ 1:54)" loading="lazy" data-zoom="media/ing_turmeric.jpg" data-caption="Turmeric powder / haldi (video frame @ 1:54)" />
+                <span class="item-thumb" role="img" aria-label="Turmeric powder / haldi">🫙</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Turmeric Powder (Haldi / हल्दी)</span>
@@ -1681,7 +1685,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-chilipowder" />
-                <img class="item-thumb" src="media/ing_chilipowder.jpg" alt="Red chili powder on spice spoon (video frame @ 1:56)" loading="lazy" data-zoom="media/ing_chilipowder.jpg" data-caption="Red chili powder on spice spoon (video frame @ 1:56)" />
+                <span class="item-thumb" role="img" aria-label="Red chili powder on spice spoon">🌶️</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Red Chili Powder (Lal Mirch Powder / लाल मिर्च)</span>
@@ -1694,7 +1698,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="ing-coriander" />
-                <img class="item-thumb" src="media/ing_coriander.jpg" alt="Fresh chopped coriander garnish (video frame @ 3:12)" loading="lazy" data-zoom="media/ing_coriander.jpg" data-caption="Fresh chopped coriander garnish (video frame @ 3:12)" />
+                <span class="item-thumb" role="img" aria-label="Fresh chopped coriander garnish">🌿</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Fresh Coriander Leaves (Hara Dhaniya / हरा धनिया) <span class="tag-visual">Visual Only</span></span>
@@ -1728,7 +1732,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-cooker" />
-                <img class="item-thumb" src="media/tool_cooker.jpg" alt="Stainless steel pressure cooker with lid & whistle (video frame @ 2:06)" loading="lazy" data-zoom="media/tool_cooker.jpg" data-caption="Stainless steel pressure cooker with lid & whistle (video frame @ 2:06)" />
+                <span class="item-thumb" role="img" aria-label="Stainless steel pressure cooker with lid & whistle">🍲</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Pressure Cooker (Cooker / कुकर · <span data-cooker-size="1">3–5 L</span>)</span>
@@ -1740,7 +1744,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-stove" />
-                <img class="item-thumb" src="media/tool_stove.jpg" alt="Pressure cooker on gas stove burner (video frame @ 0:40)" loading="lazy" data-zoom="media/tool_stove.jpg" data-caption="Pressure cooker on gas stove burner (video frame @ 0:40)" />
+                <span class="item-thumb" role="img" aria-label="Pressure cooker on gas stove burner">🔥</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Gas Stove (Gas / गैस चूल्हा)</span>
@@ -1752,7 +1756,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-ladle" />
-                <img class="item-thumb" src="media/tool_ladle.jpg" alt="Long-handled stainless steel cooking spoon/ladle (video frame @ 2:04)" loading="lazy" data-zoom="media/tool_ladle.jpg" data-caption="Long-handled stainless steel cooking spoon/ladle (video frame @ 2:04)" />
+                <span class="item-thumb" role="img" aria-label="Long-handled stainless steel cooking spoon/ladle">🥄</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Long Cooking Spoon (Karchhi / Bada Chammach / करछी)</span>
@@ -1770,7 +1774,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-mixbowl" />
-                <img class="item-thumb" src="media/tool_mixbowl.jpg" alt="Medium stainless steel mixing/washing bowl (video frame @ 0:14)" loading="lazy" data-zoom="media/tool_mixbowl.jpg" data-caption="Medium stainless steel mixing/washing bowl (video frame @ 0:14)" />
+                <span class="item-thumb" role="img" aria-label="Medium stainless steel mixing/washing bowl">🥣</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Medium Steel Washing Bowl (Bada Katora / Patila / बड़ा कटोरा)</span>
@@ -1782,7 +1786,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-meas-cups" />
-                <img class="item-thumb" src="media/tool_meas_cups.jpg" alt="Measuring cup 1 cup & 1/2 cup (video frame @ 0:06)" loading="lazy" data-zoom="media/tool_meas_cups.jpg" data-caption="Measuring cup 1 cup & 1/2 cup (video frame @ 0:06)" />
+                <span class="item-thumb" role="img" aria-label="Measuring cup 1 cup & 1/2 cup">🥄</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Measuring Cups (Naapne ke Cup / नापने के कप — 1 cup &amp; ½ cup)</span>
@@ -1794,7 +1798,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-glass" />
-                <img class="item-thumb" src="media/tool_glass.jpg" alt="Stainless steel drinking glass/tumbler (video frame @ 0:15)" loading="lazy" data-zoom="media/tool_glass.jpg" data-caption="Stainless steel drinking glass/tumbler (video frame @ 0:15)" />
+                <span class="item-thumb" role="img" aria-label="Stainless steel drinking glass/tumbler">💧</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Steel Drinking Glass (Steel ka Gilas / स्टील का गिलास · ~250 ml)</span>
@@ -1806,7 +1810,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-spicespoons" />
-                <img class="item-thumb" src="media/tool_spicespoons.jpg" alt="Small masala spice spoon (video frame @ 0:41)" loading="lazy" data-zoom="media/tool_spicespoons.jpg" data-caption="Small masala spice spoon (video frame @ 0:41)" />
+                <span class="item-thumb" role="img" aria-label="Small masala spice spoon">🥄</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Small Spice Spoons (Masale ke Chhote Chammach / छोटे चम्मच)</span>
@@ -1818,7 +1822,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-katoris" />
-                <img class="item-thumb" src="media/tool_katoris.jpg" alt="Small clear glass prep bowl / katori (video frame @ 0:34)" loading="lazy" data-zoom="media/tool_katoris.jpg" data-caption="Small clear glass prep bowl / katori (video frame @ 0:34)" />
+                <span class="item-thumb" role="img" aria-label="Small clear glass prep bowl / katori">🥣</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">5 Small Bowls (Chhoti Katoriyaan / छोटी कटोरियाँ)</span>
@@ -1836,7 +1840,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-knife" />
-                <img class="item-thumb" src="media/tool_knife.jpg" alt="Chef's knife and wooden chopping board" loading="lazy" data-zoom="media/tool_knife.jpg" data-caption="Chef's knife and wooden chopping board" />
+                <span class="item-thumb" role="img" aria-label="Chef's knife and wooden chopping board">🔪</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Kitchen Knife &amp; Cutting Board (Chaku aur Board / चाकू) <span class="tag-prep">Prep First</span></span>
@@ -1848,7 +1852,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-strainer" />
-                <img class="item-thumb" src="media/tool_strainer.jpg" alt="Kitchen strainer / colander for draining grains" loading="lazy" data-zoom="media/tool_strainer.jpg" data-caption="Kitchen strainer / colander for draining grains" />
+                <span class="item-thumb" role="img" aria-label="Kitchen strainer / colander for draining grains">💧</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Strainer / Garlic Crusher (Chhalni / Kootne wala / छलनी) <span class="tag-prep">Optional</span></span>
@@ -1860,7 +1864,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="tool-servebowl" />
-                <img class="item-thumb" src="media/tool_servebowl.jpg" alt="White serving bowl (video frame @ 2:58)" loading="lazy" data-zoom="media/tool_servebowl.jpg" data-caption="White serving bowl (video frame @ 2:58)" />
+                <span class="item-thumb" role="img" aria-label="White serving bowl">🥣</span>
                 <div class="item-body">
                   <div class="item-top">
                     <span class="item-name">Serving Bowl (Parosne ka Bowl / परोसने का बाउल)</span>
@@ -1901,7 +1905,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-garlic" />
-                <img class="item-thumb" src="media/prep_garlic.jpg" alt="Finely minced/chopped garlic in bowl" loading="lazy" data-zoom="media/prep_garlic.jpg" data-caption="Finely minced/chopped garlic in bowl" />
+                <span class="item-thumb" role="img" aria-label="Finely minced/chopped garlic in bowl">🧄</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Crush or chop garlic (Lehsun kootna / kaatna) (<span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span>)</span></div>
                   <div class="item-detail">Peel (chheel lo) <span data-range="5,6" data-round="1" data-sing="clove" data-plur="cloves">5–6 garlic cloves (lehsun ki kaliyaan)</span>, crush or chop very small, and keep in a small bowl (katori).</div>
@@ -1911,7 +1915,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-chili" />
-                <img class="item-thumb" src="media/prep_chili.jpg" alt="Sliced green chilies ready in prep bowl (video frame @ 0:55)" loading="lazy" data-zoom="media/prep_chili.jpg" data-caption="Sliced green chilies ready in prep bowl (video frame @ 0:55)" />
+                <span class="item-thumb" role="img" aria-label="Sliced green chilies ready in prep bowl">🌶️</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Cut <span data-qty="2" data-sing="green chili" data-plur="green chilies">2 green chilies</span> (Hari mirch kaato)</span></div>
                   <div class="item-detail">Wash, remove stems, slice into small thin rounds, and place in a small prep bowl.</div>
@@ -1921,7 +1925,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-tomato" />
-                <img class="item-thumb" src="media/prep_tomato.jpg" alt="Finely diced tomato ready in prep bowl (video frame @ 1:04)" loading="lazy" data-zoom="media/prep_tomato.jpg" data-caption="Finely diced tomato ready in prep bowl (video frame @ 1:04)" />
+                <span class="item-thumb" role="img" aria-label="Finely diced tomato ready in prep bowl">🍅</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Chop <span data-qty="1" data-sing="medium tomato" data-plur="medium tomatoes">1 medium tomato</span> (Tamatar barik kaato)</span></div>
                   <div class="item-detail">Wash, core, chop into small even cubes (~½ cm), and transfer to a small prep bowl.</div>
@@ -1931,7 +1935,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-herbs" />
-                <img class="item-thumb" src="media/prep_herbs.jpg" alt="Fresh coriander (cilantro) leaves ready to rinse & chop" loading="lazy" data-zoom="media/prep_herbs.jpg" data-caption="Fresh coriander (cilantro) leaves ready to rinse & chop" />
+                <span class="item-thumb" role="img" aria-label="Fresh coriander (cilantro) leaves ready to rinse & chop">🌿</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Wash curry leaves &amp; chop coriander (Kadi patta aur hara dhaniya)</span></div>
                   <div class="item-detail">Rinse <span data-range="5,10" data-round="1" data-sing="curry leaf" data-plur="curry leaves">5–10 curry leaves</span> and pat dry (prevents oil splatter). Wash &amp; chop fresh coriander leaves for final garnish.</div>
@@ -1951,7 +1955,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-oil" />
-                <img class="item-thumb" src="media/prep_oil.jpg" alt="3 tbsp oil pre-measured in small glass bowl (video frame @ 0:34)" loading="lazy" data-zoom="media/prep_oil.jpg" data-caption="3 tbsp oil pre-measured in small glass bowl (video frame @ 0:34)" />
+                <span class="item-thumb" role="img" aria-label="3 tbsp oil pre-measured in small glass bowl">🫙</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Measure <span data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span> oil into a small bowl</span></div>
                   <div class="item-detail">Ready to pour cleanly into the dry pressure cooker.</div>
@@ -1961,7 +1965,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-spices" />
-                <img class="item-thumb" src="media/prep_spices.jpg" alt="Spice spoon & spices staged next to stove (video frame @ 1:56)" loading="lazy" data-zoom="media/prep_spices.jpg" data-caption="Spice spoon & spices staged next to stove (video frame @ 1:56)" />
+                <span class="item-thumb" role="img" aria-label="Spice spoon & spices staged next to stove">🫙</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Keep spice box open nearby (Masale ka dibba paas rakho)</span></div>
                   <div class="item-detail">Keep mustard seeds, jeera, salt, turmeric powder, and red chili powder open with spice spoons within arm's reach.</div>
@@ -1971,7 +1975,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-water" />
-                <img class="item-thumb" src="media/prep_water.jpg" alt="Steel drinking glass pouring water (video frame @ 2:32)" loading="lazy" data-zoom="media/prep_water.jpg" data-caption="Steel drinking glass pouring water (video frame @ 2:32)" />
+                <span class="item-thumb" role="img" aria-label="Steel drinking glass pouring water">💧</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Ready drinking glass &amp; water supply</span></div>
                   <div class="item-detail">You'll pour <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> before sealing the cooker and <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> after pressure cooking (warm water works great for batch 2).</div>
@@ -1991,7 +1995,7 @@
             <li>
               <label class="check-item">
                 <input type="checkbox" data-key="prep-wash" />
-                <img class="item-thumb" src="media/prep_wash.gif" alt="Animated preview: measuring, washing & draining rice and dal (0:05–0:31)" loading="lazy" data-zoom="media/prep_wash.gif" data-caption="Animated preview: measuring, washing & draining rice and dal (0:05–0:31)" />
+                <span class="item-thumb" role="img" aria-label="Animated preview: measuring, washing & draining rice and dal (0:05–0:31)">💧</span>
                 <div class="item-body">
                   <div class="item-top"><span class="item-name">Measure, wash &amp; drain <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice + <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> dal</span></div>
                   <div class="item-detail">Shown on camera in Steps 1–4 below (<code>0:05–0:33</code>). Rinse 2–3 times until water runs less cloudy; no long pre-soak is used in the video (resting drained while oil heats &amp; tempering cooks is enough).</div>
@@ -1999,19 +2003,11 @@
               </label>
             </li>
           </ul>
-          <div class="gif-box" style="margin-top:4px;">
-            <div class="gif-frame-wrap" data-zoom="media/prep_wash.gif" data-caption="Pre-Prep C: Measuring, washing & draining rice + moong dal (0:05–0:31)">
-              <img src="media/prep_wash.gif" alt="Animated video loop of measuring and washing rice and moong dal" loading="lazy" />
-              <span class="gif-badge"><span class="gif-dot"></span>VIDEO LOOP · 0:05–0:31</span>
-            </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/prep_wash.gif" data-caption="Pre-Prep C: Measuring, washing & draining rice + moong dal (0:05–0:31)">🔍 Zoom clip</button></div>
-          </div>
+          
               <div class="video-box" style="margin-top:4px;">
-            <div class="video-frame-wrap">
-              <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=5&amp;end=33&amp;rel=0&amp;modestbranding=1" title="Pre-prep: measure and wash rice and moong dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-            </div>
+            <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
             <div class="video-bar">
-              <button class="replay-btn" type="button">↺ Replay 0:05–0:33</button>
+              
               <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=5" target="_blank" rel="noopener">Open clip on YouTube ↗</a>
             </div>
           </div>
@@ -2031,9 +2027,7 @@
         <div class="section-counter">27 Steps · 0:05 → 3:19</div>
       </div>
 
-      <div class="note-box" style="margin-bottom:22px;">
-        <strong>Why YouTube Doesn’t Play Inside This Page:</strong> The creator of this video (<em>Shri Mahalakshami Kitchen</em>) turned off “allow embedding on other websites” in their YouTube settings (<code>playableInEmbed: false</code>), so YouTube blocks playing it inside any webpage. Every step shows both a <strong>real moving video clip (GIF)</strong> on the left AND the <strong>embedded YouTube snippet (<code>?start=&amp;end=</code>)</strong> side-by-side on the right—with a red <strong>YouTube @ mm:ss ↗</strong> button below each embed to jump straight to that exact second on YouTube!
-      </div>
+      <div class="note-box" style="margin-bottom:22px;"><strong>Watch each step:</strong> This channel does not let its videos play on other websites. The red <strong>YouTube @ mm:ss ↗</strong> button under each step opens that exact second on YouTube.</div>
 
       <!-- Bird's-Eye Mini-Map -->
       <div class="flow-overview">
@@ -2121,19 +2115,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_01.gif" data-caption="Scooping & pouring 1 cup white rice into steel bowl (0:05–0:09)">
-                  <img src="media/step_01.gif" alt="Scooping & pouring 1 cup white rice into steel bowl" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:05–0:09</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_01.gif" data-caption="Scooping & pouring 1 cup white rice into steel bowl (0:05–0:09)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=5&amp;end=9&amp;rel=0&amp;modestbranding=1" title="Step 1: Add 1 cup rice" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=5" target="_blank" rel="noopener">YouTube @ 0:05 ↗</a>
               </div>
             </div>
@@ -2159,19 +2145,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_02.gif" data-caption="Adding 1/2 cup yellow moong dal onto rice (0:09–0:15)">
-                  <img src="media/step_02.gif" alt="Adding 1/2 cup yellow moong dal onto rice" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:09–0:15</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_02.gif" data-caption="Adding 1/2 cup yellow moong dal onto rice (0:09–0:15)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=9&amp;end=15&amp;rel=0&amp;modestbranding=1" title="Step 2: Add 1/2 cup moong dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=9" target="_blank" rel="noopener">YouTube @ 0:09 ↗</a>
               </div>
             </div>
@@ -2198,19 +2176,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_03.gif" data-caption="Pouring water & rubbing rice and dal well by hand (0:15–0:29)">
-                  <img src="media/step_03.gif" alt="Pouring water & rubbing rice and dal well by hand" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:15–0:29</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_03.gif" data-caption="Pouring water & rubbing rice and dal well by hand (0:15–0:29)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=15&amp;end=29&amp;rel=0&amp;modestbranding=1" title="Step 3: Wash rice and dal well" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=15" target="_blank" rel="noopener">YouTube @ 0:15 ↗</a>
               </div>
             </div>
@@ -2235,19 +2205,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_04.gif" data-caption="Draining cloudy rinse water completely (0:29–0:33)">
-                  <img src="media/step_04.gif" alt="Draining cloudy rinse water completely" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:29–0:33</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_04.gif" data-caption="Draining cloudy rinse water completely (0:29–0:33)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=29&amp;end=33&amp;rel=0&amp;modestbranding=1" title="Step 4: Drain rice and moong dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=29" target="_blank" rel="noopener">YouTube @ 0:29 ↗</a>
               </div>
             </div>
@@ -2290,19 +2252,11 @@
                     </div>
                   </div>
                   <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_05.gif" data-caption="Pouring 3 tbsp oil & checking heat with palm (0:33–0:41)">
-                  <img src="media/step_05.gif" alt="Pouring 3 tbsp oil & checking heat with palm" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:33–0:41</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_05.gif" data-caption="Pouring 3 tbsp oil & checking heat with palm (0:33–0:41)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=33&amp;end=41&amp;rel=0&amp;modestbranding=1" title="Step 5: Heat 3 tbsp oil in pressure cooker" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Replay clip</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=33" target="_blank" rel="noopener">YouTube @ 0:33 ↗</a>
                     </div>
                   </div>
@@ -2329,19 +2283,11 @@
                     <div class="step-cue"><strong>Quick Tip:</strong> If you still need to finish dicing the tomato, do it right now while the oil comes up to temperature!</div>
                   </div>
                   <div class="step-media-row">
-                    <div class="gif-box">
-                      <div class="gif-frame-wrap" data-zoom="media/par_b1.gif" data-caption="Drained grains resting & tempering bowls staged">
-                        <img src="media/par_b1.gif" alt="Drained grains resting & tempering bowls staged" loading="lazy" />
-                        <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP</span>
-                      </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/par_b1.gif" data-caption="Drained grains resting & tempering bowls staged">🔍 Zoom clip</button></div>
-                    </div>
+                    
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=51&amp;end=66&amp;rel=0&amp;modestbranding=1" title="Parallel B1: Aromatics ready in small bowls" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Preview bowls (0:51–1:06)</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=51" target="_blank" rel="noopener">YouTube @ 0:51 ↗</a>
                     </div>
                   </div>
@@ -2384,19 +2330,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_06.gif" data-caption="Adding mustard seeds & letting them pop in oil (0:41–0:46)">
-                  <img src="media/step_06.gif" alt="Adding mustard seeds & letting them pop in oil" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:41–0:46</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_06.gif" data-caption="Adding mustard seeds & letting them pop in oil (0:41–0:46)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=41&amp;end=46&amp;rel=0&amp;modestbranding=1" title="Step 6: Add mustard seeds" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=41" target="_blank" rel="noopener">YouTube @ 0:41 ↗</a>
               </div>
             </div>
@@ -2422,19 +2360,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_07.gif" data-caption="Adding cumin (jeera) seeds & sizzling (0:46–0:51)">
-                  <img src="media/step_07.gif" alt="Adding cumin (jeera) seeds & sizzling" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:46–0:51</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_07.gif" data-caption="Adding cumin (jeera) seeds & sizzling (0:46–0:51)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=46&amp;end=51&amp;rel=0&amp;modestbranding=1" title="Step 7: Add cumin seeds" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=46" target="_blank" rel="noopener">YouTube @ 0:46 ↗</a>
               </div>
             </div>
@@ -2460,19 +2390,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_08.gif" data-caption="Dropping crushed/minced garlic into tadka (0:51–0:55)">
-                  <img src="media/step_08.gif" alt="Dropping crushed/minced garlic into tadka" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:51–0:55</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_08.gif" data-caption="Dropping crushed/minced garlic into tadka (0:51–0:55)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=51&amp;end=55&amp;rel=0&amp;modestbranding=1" title="Step 8: Add garlic" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=51" target="_blank" rel="noopener">YouTube @ 0:51 ↗</a>
               </div>
             </div>
@@ -2498,19 +2420,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_09.gif" data-caption="Adding 2 sliced green chilies (0:55–0:58)">
-                  <img src="media/step_09.gif" alt="Adding 2 sliced green chilies" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:55–0:58</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_09.gif" data-caption="Adding 2 sliced green chilies (0:55–0:58)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=55&amp;end=58&amp;rel=0&amp;modestbranding=1" title="Step 9: Add 2 green chilies" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=55" target="_blank" rel="noopener">YouTube @ 0:55 ↗</a>
               </div>
             </div>
@@ -2536,19 +2450,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_10.gif" data-caption="Tossing in 5–10 fresh curry leaves (0:58–1:03)">
-                  <img src="media/step_10.gif" alt="Tossing in 5–10 fresh curry leaves" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 0:58–1:03</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_10.gif" data-caption="Tossing in 5–10 fresh curry leaves (0:58–1:03)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=58&amp;end=63&amp;rel=0&amp;modestbranding=1" title="Step 10: Add curry leaves" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=58" target="_blank" rel="noopener">YouTube @ 0:58 ↗</a>
               </div>
             </div>
@@ -2574,19 +2480,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_11.gif" data-caption="Pouring 1 finely diced tomato over tadka (1:03–1:09)">
-                  <img src="media/step_11.gif" alt="Pouring 1 finely diced tomato over tadka" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:03–1:09</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_11.gif" data-caption="Pouring 1 finely diced tomato over tadka (1:03–1:09)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=63&amp;end=69&amp;rel=0&amp;modestbranding=1" title="Step 11: Add 1 chopped tomato" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=63" target="_blank" rel="noopener">YouTube @ 1:03 ↗</a>
               </div>
             </div>
@@ -2613,19 +2511,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_12.gif" data-caption="Stirring & sautéing tomatoes with steel spoon (1:09–1:25)">
-                  <img src="media/step_12.gif" alt="Stirring & sautéing tomatoes with steel spoon" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:09–1:25</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_12.gif" data-caption="Stirring & sautéing tomatoes with steel spoon (1:09–1:25)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=69&amp;end=85&amp;rel=0&amp;modestbranding=1" title="Step 12: Sauté tomatoes and tadka" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=69" target="_blank" rel="noopener">YouTube @ 1:09 ↗</a>
               </div>
             </div>
@@ -2659,19 +2549,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_13.gif" data-caption="Adding washed dal & rice into pressure cooker (1:25–1:33)">
-                  <img src="media/step_13.gif" alt="Adding washed dal & rice into pressure cooker" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:25–1:33</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_13.gif" data-caption="Adding washed dal & rice into pressure cooker (1:25–1:33)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=85&amp;end=93&amp;rel=0&amp;modestbranding=1" title="Step 13: Add washed dal and rice" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=85" target="_blank" rel="noopener">YouTube @ 1:25 ↗</a>
               </div>
             </div>
@@ -2697,19 +2579,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_14.gif" data-caption="Pouring 2 steel glasses of water (1:33–1:39)">
-                  <img src="media/step_14.gif" alt="Pouring 2 steel glasses of water" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:33–1:39</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_14.gif" data-caption="Pouring 2 steel glasses of water (1:33–1:39)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=93&amp;end=99&amp;rel=0&amp;modestbranding=1" title="Step 14: Add 2 glasses of water" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=93" target="_blank" rel="noopener">YouTube @ 1:33 ↗</a>
               </div>
             </div>
@@ -2735,19 +2609,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_15.gif" data-caption="Mixing dal, rice, water & tempering evenly (1:39–1:48)">
-                  <img src="media/step_15.gif" alt="Mixing dal, rice, water & tempering evenly" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:39–1:48</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_15.gif" data-caption="Mixing dal, rice, water & tempering evenly (1:39–1:48)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=99&amp;end=108&amp;rel=0&amp;modestbranding=1" title="Step 15: Mix dal rice water and tempering" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=99" target="_blank" rel="noopener">YouTube @ 1:39 ↗</a>
               </div>
             </div>
@@ -2773,19 +2639,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_16.gif" data-caption="Adding salt across the broth (1:48–1:51)">
-                  <img src="media/step_16.gif" alt="Adding salt across the broth" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:48–1:51</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_16.gif" data-caption="Adding salt across the broth (1:48–1:51)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=108&amp;end=111&amp;rel=0&amp;modestbranding=1" title="Step 16: Add salt" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=108" target="_blank" rel="noopener">YouTube @ 1:48 ↗</a>
               </div>
             </div>
@@ -2811,19 +2669,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_17.gif" data-caption="Adding turmeric powder (haldi) (1:51–1:55)">
-                  <img src="media/step_17.gif" alt="Adding turmeric powder (haldi)" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:51–1:55</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_17.gif" data-caption="Adding turmeric powder (haldi) (1:51–1:55)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=111&amp;end=115&amp;rel=0&amp;modestbranding=1" title="Step 17: Add turmeric powder" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=111" target="_blank" rel="noopener">YouTube @ 1:51 ↗</a>
               </div>
             </div>
@@ -2849,19 +2699,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_18.gif" data-caption="Adding red chili powder (1:55–1:59)">
-                  <img src="media/step_18.gif" alt="Adding red chili powder" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:55–1:59</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_18.gif" data-caption="Adding red chili powder (1:55–1:59)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=115&amp;end=119&amp;rel=0&amp;modestbranding=1" title="Step 18: Add red chili powder" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=115" target="_blank" rel="noopener">YouTube @ 1:55 ↗</a>
               </div>
             </div>
@@ -2888,19 +2730,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_19.gif" data-caption="Stirring spices evenly into golden broth (1:59–2:05)">
-                  <img src="media/step_19.gif" alt="Stirring spices evenly into golden broth" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 1:59–2:05</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_19.gif" data-caption="Stirring spices evenly into golden broth (1:59–2:05)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=119&amp;end=125&amp;rel=0&amp;modestbranding=1" title="Step 19: Mix spices into khichdi broth" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=119" target="_blank" rel="noopener">YouTube @ 1:59 ↗</a>
               </div>
             </div>
@@ -2926,19 +2760,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_20.gif" data-caption="Covering pressure cooker & locking lid (2:05–2:15)">
-                  <img src="media/step_20.gif" alt="Covering pressure cooker & locking lid" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:05–2:15</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_20.gif" data-caption="Covering pressure cooker & locking lid (2:05–2:15)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=125&amp;end=135&amp;rel=0&amp;modestbranding=1" title="Step 20: Cover and lock pressure cooker lid" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=125" target="_blank" rel="noopener">YouTube @ 2:05 ↗</a>
               </div>
             </div>
@@ -2988,19 +2814,11 @@
                     </div>
                   </div>
                   <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_21.gif" data-caption="Pressure cooking for 2 whistles (2:15–2:24)">
-                  <img src="media/step_21.gif" alt="Pressure cooking for 2 whistles" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:15–2:24</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_21.gif" data-caption="Pressure cooking for 2 whistles (2:15–2:24)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=135&amp;end=144&amp;rel=0&amp;modestbranding=1" title="Step 21: Cook on gas for 2 whistles (2 Seeti aane do)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Replay clip</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=135" target="_blank" rel="noopener">YouTube @ 2:15 ↗</a>
                     </div>
                   </div>
@@ -3030,19 +2848,11 @@
                     </div>
                   </div>
                   <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_22.gif" data-caption="Checking whistle valve & opening lid (2:24–2:31)">
-                  <img src="media/step_22.gif" alt="Checking whistle valve & opening lid" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:24–2:31</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_22.gif" data-caption="Checking whistle valve & opening lid (2:24–2:31)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=144&amp;end=151&amp;rel=0&amp;modestbranding=1" title="Step 22: Check whistle and open pressure cooker lid" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Replay clip</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=144" target="_blank" rel="noopener">YouTube @ 2:24 ↗</a>
                     </div>
                   </div>
@@ -3070,19 +2880,11 @@
                     <p class="step-desc">While the cooker builds pressure for 2 whistles, keep <strong><span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> of clean water</strong> (~<span data-ml="500">500 ml</span>) ready beside the stove (optionally warm/hot water in a kettle so Step 25 boils almost immediately!).</p>
                   </div>
                   <div class="step-media-row">
-                    <div class="gif-box">
-                      <div class="gif-frame-wrap" data-zoom="media/par_b2a.gif" data-caption="2 fresh glasses of water ready for thinning">
-                        <img src="media/par_b2a.gif" alt="2 fresh glasses of water ready for thinning" loading="lazy" />
-                        <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP</span>
-                      </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/par_b2a.gif" data-caption="2 fresh glasses of water ready for thinning">🔍 Zoom clip</button></div>
-                    </div>
+                    
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=151&amp;end=159&amp;rel=0&amp;modestbranding=1" title="Parallel B2a: Preview of adding 2 glasses of water" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Preview water pour</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=151" target="_blank" rel="noopener">YouTube @ 2:31 ↗</a>
                     </div>
                   </div>
@@ -3107,19 +2909,11 @@
                     <p class="step-desc">While waiting for the steam (bhaap) to release, chop fresh coriander leaves (hara dhaniya) if not done yet, keep your serving bowl ready, and quickly wash the empty bowls (katoriyaan).</p>
                   </div>
                   <div class="step-media-row">
-                    <div class="gif-box">
-                      <div class="gif-frame-wrap" data-zoom="media/par_b2b.gif" data-caption="Coriander garnish & white serving bowl staged">
-                        <img src="media/par_b2b.gif" alt="Coriander garnish & white serving bowl staged" loading="lazy" />
-                        <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP</span>
-                      </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/par_b2b.gif" data-caption="Coriander garnish & white serving bowl staged">🔍 Zoom clip</button></div>
-                    </div>
+                    
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=190&amp;end=196&amp;rel=0&amp;modestbranding=1" title="Parallel B2b: Preview of coriander garnish on serving bowl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Preview garnish</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=190" target="_blank" rel="noopener">YouTube @ 3:10 ↗</a>
                     </div>
                   </div>
@@ -3161,19 +2955,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_23.gif" data-caption="Pouring 2 more glasses of water on cooked khichdi (2:31–2:39)">
-                  <img src="media/step_23.gif" alt="Pouring 2 more glasses of water on cooked khichdi" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:31–2:39</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_23.gif" data-caption="Pouring 2 more glasses of water on cooked khichdi (2:31–2:39)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=151&amp;end=159&amp;rel=0&amp;modestbranding=1" title="Step 23: Add 2 more glasses of water" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=151" target="_blank" rel="noopener">YouTube @ 2:31 ↗</a>
               </div>
             </div>
@@ -3200,19 +2986,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_24.gif" data-caption="Stirring & lightly mashing until creamy (2:39–2:49)">
-                  <img src="media/step_24.gif" alt="Stirring & lightly mashing until creamy" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:39–2:49</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_24.gif" data-caption="Stirring & lightly mashing until creamy (2:39–2:49)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=159&amp;end=169&amp;rel=0&amp;modestbranding=1" title="Step 24: Mix and lightly mash khichdi" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=159" target="_blank" rel="noopener">YouTube @ 2:39 ↗</a>
               </div>
             </div>
@@ -3255,19 +3033,11 @@
                     </div>
                   </div>
                   <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_25.gif" data-caption="Boiling uncovered for 1 minute until bubbling (2:49–2:57)">
-                  <img src="media/step_25.gif" alt="Boiling uncovered for 1 minute until bubbling" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:49–2:57</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_25.gif" data-caption="Boiling uncovered for 1 minute until bubbling (2:49–2:57)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=169&amp;end=177&amp;rel=0&amp;modestbranding=1" title="Step 25: Boil khichdi for 1 minute" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Replay clip</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=169" target="_blank" rel="noopener">YouTube @ 2:49 ↗</a>
                     </div>
                   </div>
@@ -3293,19 +3063,11 @@
                     <p class="step-desc">Place the clean <strong>white serving bowl</strong> on a heat-safe mat right next to the stove with your chopped <strong>fresh coriander leaves</strong> ready. Khichdi thickens as it cools, so immediate plating keeps it silky and hot.</p>
                   </div>
                   <div class="step-media-row">
-                    <div class="gif-box">
-                      <div class="gif-frame-wrap" data-zoom="media/par_b3.gif" data-caption="Serving bowl positioned next to stove for plating">
-                        <img src="media/par_b3.gif" alt="Serving bowl positioned next to stove for plating" loading="lazy" />
-                        <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP</span>
-                      </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/par_b3.gif" data-caption="Serving bowl positioned next to stove for plating">🔍 Zoom clip</button></div>
-                    </div>
+                    
               <div class="video-box">
-                    <div class="video-frame-wrap">
-                      <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=177&amp;end=184&amp;rel=0&amp;modestbranding=1" title="Parallel B3: Serving bowl ready for ladling" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-                    </div>
+                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
                     <div class="video-bar">
-                      <button class="replay-btn" type="button">↺ Preview serving setup</button>
+                      
                       <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=177" target="_blank" rel="noopener">YouTube @ 2:57 ↗</a>
                     </div>
                   </div>
@@ -3347,19 +3109,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_26.gif" data-caption="Ladling hot khichdi into white serving bowl (2:57–3:10)">
-                  <img src="media/step_26.gif" alt="Ladling hot khichdi into white serving bowl" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 2:57–3:10</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_26.gif" data-caption="Ladling hot khichdi into white serving bowl (2:57–3:10)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=177&amp;end=190&amp;rel=0&amp;modestbranding=1" title="Step 26: Transfer khichdi into serving bowl" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=177" target="_blank" rel="noopener">YouTube @ 2:57 ↗</a>
               </div>
             </div>
@@ -3384,19 +3138,11 @@
               </div>
             </div>
             <div class="step-media-row">
-              <div class="gif-box">
-                <div class="gif-frame-wrap" data-zoom="media/step_27.gif" data-caption="Garnishing with fresh coriander leaves & serving (3:10–3:19)">
-                  <img src="media/step_27.gif" alt="Garnishing with fresh coriander leaves & serving" loading="lazy" />
-                  <span class="gif-badge"><span class="gif-dot"></span>REAL VIDEO LOOP · 3:10–3:19</span>
-                </div>
-                <div class="gif-actions-bar"><span style="font-size:0.75rem;color:var(--ink-muted);font-weight:600;">Real video loop (GIF)</span><button class="zoom-pill-btn" type="button" data-zoom="media/step_27.gif" data-caption="Garnishing with fresh coriander leaves & serving (3:10–3:19)">🔍 Zoom clip</button></div>
-              </div>
+              
               <div class="video-box">
-              <div class="video-frame-wrap">
-                <iframe src="https://www.youtube.com/embed/5hIYdnIerJg?start=190&amp;end=199&amp;rel=0&amp;modestbranding=1" title="Step 27: Garnish with fresh coriander leaves and serve" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
-              </div>
+              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
               <div class="video-bar">
-                <button class="replay-btn" type="button">↺ Replay clip</button>
+                
                 <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=190" target="_blank" rel="noopener">YouTube @ 3:10 ↗</a>
               </div>
             </div>
@@ -3408,7 +3154,7 @@
     </section>
 
     <footer class="footer">
-      Built directly from frame-by-frame analysis of
+      Steps and times follow the video
       <a href="https://www.youtube.com/watch?v=5hIYdnIerJg" target="_blank" rel="noopener">Simple and Tasty Dal Khichadi Recipe — Shri Mahalakshami Kitchen</a>.
       Tip: Checkboxes save automatically in your browser so you can pick up right where you left off.
     </footer>

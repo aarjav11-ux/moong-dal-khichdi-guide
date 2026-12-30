@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8" /><meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simple &amp; Tasty Moong Dal Khichdi — Step-by-Step Cooking Process</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>" />
+  <title>Moong Dal Khichdi — Quick Veg Recipes</title>
+  <meta name="description" content="Moong Dal Khichdi: ingredients that scale for 1 to 20 people and 16 simple steps with video clips." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍛</text></svg>" />
   <style>
     :root {
       --bg: #faf6f0;
@@ -1370,666 +1371,104 @@
     details.embed-drawer[open] summary { margin-bottom: 8px; }
     body.compact-videos .step-media-row { display: none; }
     @media (max-width: 860px) { .step-media-row { grid-template-columns: 1fr; } }
-  
-    /* no copied media: emoji tiles + YouTube clip only */
+
+    .m-hero { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:20px; align-items:center; margin-bottom:16px; }
+    .m-hero img { width:100%; border-radius:14px; display:block; }
+    .m-cap { font-size:.75rem; color:var(--ink-muted); margin-top:4px; }
+    .m-list { list-style:none; } .m-list .check-item input { flex:none; }
+    .m-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; align-items:start; }
+    .m-note { background:var(--saffron-soft); border-left:4px solid var(--saffron); border-radius:8px; padding:10px 14px; margin:0 0 12px; font-size:.94rem; }
+    .m-note.g { background:var(--plum-soft); border-color:var(--plum); }
+    .m-note.soak { background:var(--parallel-soft); border-color:var(--parallel); }
+    .m-steps { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:22px; align-items:start; }
+    .m-video { position:sticky; top:70px; } .m-step { margin-bottom:12px; } .m-step .step-node-inner { display:block; }
+    .m-step .video-box { margin-top:12px; max-width:440px; }
+    .m-src { font-size:.9rem; color:var(--ink-muted); } .m-src li { margin:0 0 6px 18px; }
+    body.compact-videos .m-video, body.compact-videos .m-step .video-box { display:none; } body.compact-videos .m-steps { grid-template-columns:1fr; }
+    @media (max-width:700px) { .topbar-inner > div { flex-wrap:wrap !important; } .topbar .progress-bar-track { display:none; } .topbar { position:static; } }
+    @media (max-width:860px) { .m-hero, .m-steps { grid-template-columns:1fr; } .m-video { position:static; order:-1; } }
+
     span.item-thumb { display:flex; align-items:center; justify-content:center; font-size:1.75rem; cursor:default; background:var(--saffron-soft); }
     span.item-thumb:hover { transform:none; }
     .hero-photo-wrap { cursor:default; }
     .step-media-row, .lane .step-media-row { grid-template-columns:minmax(0,1fr); max-width:560px; }
-    .no-embed { background:var(--bg-subtle); border:1px solid var(--border); border-radius:12px; padding:14px; font-size:.9rem; }
-</style>
+    @media (min-width:861px) { .flowchart > .step-node > .step-node-inner { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:24px; align-items:start; } .flowchart > .step-node .step-media-row { margin-top:0; } }
+    body.compact-videos .flowchart > .step-node > .step-node-inner { grid-template-columns:1fr; }
+    .topbar-inner { padding-top:7px; padding-bottom:7px; }
+    .brand { min-width:0; max-width:230px; } .brand span:last-child { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .nav-links a, .progress-pill, .btn-ghost { white-space:nowrap; }
+    .mini-pipeline { min-width:0; } .mini-node { min-width:0; flex:1 1 0; } .mini-node-label, .mini-lane { overflow-wrap:anywhere; }
+    .no-clip { font-size:.85rem; color:var(--ink-muted); margin-top:10px; }
+    @media (max-width:1040px) { .topbar-inner { flex-wrap:wrap; } }
+    @media (max-width:1180px) and (min-width:1041px) { .progress-bar-track { display:none; } .brand { max-width:150px; } }
+    @media (max-width:760px) { .mini-pipeline { flex-wrap:wrap; } .mini-node { flex:1 1 42%; } .mini-arrow { display:none; } .nav-links { overflow-x:auto; max-width:100%; } }
+
+  </style>
 <style>.anim-pic{display:block;width:100%;max-width:300px;aspect-ratio:16/9;height:auto;margin:10px 0 12px;border-radius:12px;border:1px solid var(--border,#e7ddd0)}@media(min-width:861px){body:not(.compact-videos) .flowchart>.step-node>.step-node-inner:has(>.step-media-row){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:start}}@media(max-width:760px){.nav-links{flex-wrap:nowrap;overflow-x:auto;max-width:100%}.nav-links a{white-space:nowrap}.topbar-inner,.topbar-inner div:has(>.btn-ghost){flex-wrap:wrap!important;max-width:100%}.mini-pipeline{flex-wrap:wrap;min-width:0}.mini-node{flex:1 1 42%;min-width:0}.mini-arrow{display:none}.mini-node-label,.mini-lane{overflow-wrap:anywhere}.qty-badge{white-space:normal;max-width:100%}}</style></head>
 <body>
-
-  <!-- Sticky Navigation Bar -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="#top">
-        <span class="brand-dot">🍲</span>
-        <span>Moong Dal Khichdi Process</span>
-      </a>
-      <nav class="nav-links" aria-label="Page sections">
-        <a href="#ingredients">1. Ingredients</a>
-        <a href="#tools">2. Tools &amp; Utensils</a>
-        <a href="#pre-prep">3. Prep First</a>
-        <a href="#flow-diagram">4. Step-by-Step Flow</a>
-      </nav>
-      <div style="display:flex;align-items:center;gap:6px;flex-wrap:nowrap;">
-        <label class="topbar-serv" title="Adjust recipe proportions by number of people">
-          <span>👥</span>
-          <select id="topbar-serv-select" aria-label="Number of people">
-            <option value="1">1 person</option>
-            <option value="2" selected>2 people (1×)</option>
-            <option value="3">3 people</option>
-            <option value="4">4 people</option>
-            <option value="5">5 people</option>
-            <option value="6">6 people</option>
-            <option value="8">8 people</option>
-            <option value="10">10 people</option>
-          </select>
-        </label>
-        <div class="progress-pill" title="Completed cooking steps">
-          <span id="step-progress-text">0 / 27 steps</span>
-          <div class="progress-bar-track">
-            <div class="progress-bar-fill" id="step-progress-fill"></div>
-          </div>
-        </div>
-        <button class="btn-ghost" id="toggle-videos-btn" type="button">Hide Clips</button>
-        <button class="btn-ghost" id="reset-btn" type="button">Reset Checks</button>
-      </div>
-    </div>
-  </header>
-
+  <header class="topbar"><div class="topbar-inner">
+    <a class="brand" href="#top"><span class="brand-dot">🍛</span><span>Moong Dal Khichdi</span></a>
+    <nav class="nav-links" aria-label="Page sections"><a href="#ingredients">1. Ingredients</a><a href="#tools">2. Tools</a><a href="#pre-prep">3. Prep First</a><a href="#flow-diagram">4. Steps</a></nav>
+    <div style="display:flex;align-items:center;gap:6px;flex-wrap:nowrap;">
+      <label class="topbar-serv" title="Change the number of people"><span>👥</span><select id="topbar-serv-select" aria-label="Number of people"><option value="1">1 person</option><option value="2">2 people</option><option value="3">3 people</option><option value="4">4 people</option><option value="5" selected>5 people (1×)</option><option value="6">6 people</option><option value="8">8 people</option><option value="10">10 people</option></select></label>
+      <div class="progress-pill"><span id="step-progress-text">0 / 16 steps</span><div class="progress-bar-track"><div class="progress-bar-fill" id="step-progress-fill"></div></div></div>
+      <button class="btn-ghost" id="toggle-videos-btn" type="button">Hide Clips</button>
+      <button class="btn-ghost" id="reset-btn" type="button">Reset Checks</button>
+    </div></div></header>
   <main class="container" id="top">
+    <p style="margin:4px 0 12px;font-size:0.85rem;"><a href="https://aarjav11-ux.github.io/quick-veg-recipes/">← Home</a> · <a href="https://aarjav11-ux.github.io/quick-veg-recipes/menu/">Search all dishes</a></p>
+    <section class="hero"><div class="hero-top"><div>
+      <div class="hero-eyebrow">Meals · मूंग दाल खिचड़ी</div>
+      <h1>Moong Dal Khichdi</h1>
+      <p class="hero-sub" style="margin-bottom:0;">Video: <a href="https://www.youtube.com/watch?v=SYWtizV5oCI" target="_blank" rel="noopener">Kabita&#x27;s Kitchen (6:42) ↗</a></p>
+    </div><div class="hero-photo-wrap"><img src="media/hero.svg" alt="Drawing of Moong Dal Khichdi" /><span class="hero-photo-cap">Drawing, not a photo</span></div></div>
+    <div class="serving-bar" id="serving-bar" role="region" aria-label="Select number of people"><div class="serving-left"><span class="serving-label">👥 Cook For:</span><div class="serving-pills" id="serving-pills"><button type="button" class="serv-btn" data-people="1">1 Person</button><button type="button" class="serv-btn" data-people="2">2 People</button><button type="button" class="serv-btn" data-people="3">3 People</button><button type="button" class="serv-btn" data-people="4">4 People</button><button type="button" class="serv-btn active" data-people="5">5 People <span class=orig-dot>Original</span></button><button type="button" class="serv-btn" data-people="6">6 People</button></div>
+      <div class="serv-stepper"><button type="button" class="serv-step-btn" id="serv-minus" aria-label="Decrease people">−</button><span class="serv-step-val" id="serv-step-val">5 people</span><button type="button" class="serv-step-btn" id="serv-plus" aria-label="Increase people">+</button></div></div>
+      <div class="serving-meta"><span class="scale-badge" id="scale-badge">1× Original Recipe</span></div></div>
+    <div class="stats-grid"><div class="stat-card" style=border-color:#fcd34d;background:#fffdf5><div class="stat-label">Scaled Yield</div><div class="stat-val"><span id="stat-serves">5 people (1×)</span></div></div><div class="stat-card"><div class="stat-label">Ingredients</div><div class="stat-val">22 items</div></div><div class="stat-card"><div class="stat-label">Tools</div><div class="stat-val">4 items</div></div><div class="stat-card"><div class="stat-label">Steps</div><div class="stat-val">16 steps · 1 together</div></div><div class="stat-card"><div class="stat-label">Time</div><div class="stat-val">About 30 min</div></div><div class="stat-card"><div class="stat-label">Start early?</div><div class="stat-val">No</div></div></div>
+    <p class="m-cap" style="margin-top:10px;">Amounts are for 5 people in the original. Cooking times and whistles (सीटी) do not change with the number of people.</p></section>
+    <div class="m-note">Use the same cup for the rice, दाल and water. The rule is 3 cups of water for every cup of rice and दाल together.</div><div class="m-note g"><strong>Gluten:</strong> No wheat, मैदा or सूजी in this ingredient list. Many हींग brands contain wheat flour, so buy gluten-free हींग or leave it out.</div>
 
-    <div class="file-warning" id="file-warning">
-      <strong>YouTube Embed Note:</strong> You opened this page via <code>file://</code>, so YouTube blocks embedded iframes (Error 153 due to missing HTTP Referer). View it over local HTTP — e.g. run <code>python3 -m http.server 8899</code> in this folder and open <code>http://127.0.0.1:8899/process.html</code> — or use the <em>YouTube ↗</em> link under each step.
-    </div>
-
-    <!-- Hero Summary -->
-    <section class="hero">
-      <div class="hero-top">
-        <div>
-          <div class="hero-eyebrow">Simple Visual Cooking Guide · Pressure Cooker (कुकर) Method</div>
-          <h1>Simple &amp; Tasty Moong Dal Khichdi</h1>
-          <p class="hero-sub" style="margin-bottom:0;">
-            Every ingredient (सामग्री), kitchen tool (बर्तन), prep step (पहले से तैयारी), parallel step, and tiny cooking action from
-            <a href="https://www.youtube.com/watch?v=5hIYdnIerJg" target="_blank" rel="noopener">Shri Mahalakshami Kitchen — Simple and Tasty Dal Khichadi Recipe (3:20)</a>.
-            Written in simple English with Hindi words in brackets. Every step has a button that opens that second on YouTube.
-          </p>
-        </div>
-        <div class="hero-photo-wrap"><img src="media/hero.svg" alt="Drawing of Moong Dal Khichdi" /><span class="hero-photo-cap">Drawing, not a photo</span></div>
-      </div>
-      <!-- Interactive Serving-Size / Proportions Scaler -->
-      <div class="serving-bar" id="serving-bar" role="region" aria-label="Select number of people to scale recipe proportions">
-        <div class="serving-left">
-          <span class="serving-label">👥 Cook For:</span>
-          <div class="serving-pills" id="serving-pills">
-            <button type="button" class="serv-btn" data-people="1">1 Person</button>
-            <button type="button" class="serv-btn active" data-people="2">2 People <span class="orig-dot">Original</span></button>
-            <button type="button" class="serv-btn" data-people="3">3 People</button>
-            <button type="button" class="serv-btn" data-people="4">4 People</button>
-            <button type="button" class="serv-btn" data-people="5">5 People</button>
-            <button type="button" class="serv-btn" data-people="6">6 People</button>
-          </div>
-          <div class="serv-stepper" title="Custom number of people (1–20)">
-            <button type="button" class="serv-step-btn" id="serv-minus" aria-label="Decrease people">−</button>
-            <span class="serv-step-val" id="serv-step-val">2 people</span>
-            <button type="button" class="serv-step-btn" id="serv-plus" aria-label="Increase people">+</button>
-          </div>
-        </div>
-        <div class="serving-meta">
-          <span class="scale-badge" id="scale-badge">1× Original Recipe</span>
-        </div>
-      </div>
-
-      <div class="stats-grid">
-        <div class="stat-card" style="border-color:#fcd34d; background:#fffdf5;">
-          <div class="stat-label">Scaled Yield</div>
-          <div class="stat-val" id="stat-serves">2 people (1×)</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">Ingredients</div>
-          <div class="stat-val">14 items</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">Tools &amp; Utensils</div>
-          <div class="stat-val">11 items</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">Process Flow</div>
-          <div class="stat-val">27 steps · 3 parallel</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">Pressure Cook</div>
-          <div class="stat-val">2 whistles + 1 min boil</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-label">Est. Real Cook Time</div>
-          <div class="stat-val">~25–30 minutes</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 1: INGREDIENTS
-         ============================================================ -->
-    <section class="section" id="ingredients">
-      <div class="section-header">
-        <div>
-          <div class="section-num">Section 01 · Gather First (सामग्री इकट्ठा करो)</div>
-          <h2 class="section-title">Ingredients Needed (सामग्री)</h2>
-        </div>
-        <div class="section-counter" id="ing-counter">0 / 14 gathered</div>
-      </div>
-
-      <div class="note-box">
-        <strong>Measurement Note from Frame Analysis:</strong> The video's captions &amp; description write <code>TBPS</code> for spices &amp; salt, while visually the cook scoops with a small Indian spice-box spoon / salt spoon (closer to <strong>½–1 tsp</strong>). Both the exact video label and the visual spoon cue are noted below so you can adjust salt and spice to taste. Items tagged <span class="tag-visual">Visual Only</span> are seen in the video even though they were omitted from the YouTube description.
-      </div>
-
-      <div class="group-grid">
-        <!-- Base Grains & Liquid -->
-        <div class="panel">
-          <div class="panel-title">🌾 Rice, दाल &amp; Water (चावल, दाल और पानी)</div>
-          <ul class="checklist" data-group="ing">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-rice" />
-                <span class="item-thumb" role="img" aria-label="White rice — 1 cup">🍚</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">White Rice (चावल)</span>
-                    <span class="qty-badge" data-qty="1" data-sing="cup" data-plur="cups">1 cup</span>
-                  </div>
-                  <div class="item-detail">Short- or medium-grain white rice (caption: <em>RICE 1 CUP</em> at 0:05).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-dal" />
-                <span class="item-thumb" role="img" aria-label="Yellow moong dal — 1/2 cup">🫘</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Yellow Moong Dal (पीली मूंग दाल)</span>
-                    <span class="qty-badge" data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span>
-                  </div>
-                  <div class="item-detail">2:1 rice-to-dal ratio (caption: <em>MUG DAL 1/2 CUP</em> at 0:10).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-water" />
-                <span class="item-thumb" role="img" aria-label="Pouring cooking water">💧</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Water (पानी) <span class="tag-visual">Visual Only</span></span>
-                    <span class="qty-badge"><span data-qty="4" data-sing="glass" data-plur="glasses">4 glasses</span> + rinse</span>
-                  </div>
-                  <div class="item-detail"><span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> for pressure cooking (1:33) + <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> after opening lid (2:31), plus extra water for washing rice &amp; दाल (0:15).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Tempering & Aromatics -->
-        <div class="panel">
-          <div class="panel-title">🔥 Hot Oil Spice Mix (तड़का) &amp; Fresh Items</div>
-          <ul class="checklist" data-group="ing">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-oil" />
-                <span class="item-thumb" role="img" aria-label="Cooking oil — 3 tbsp in bowl">🫙</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Cooking Oil (तेल)</span>
-                    <span class="qty-badge" data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span>
-                  </div>
-                  <div class="item-detail">Regular cooking oil (or use desi घी for richer taste; video says <em>OIL 3 TBPS</em> at 0:34).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-mustard" />
-                <span class="item-thumb" role="img" aria-label="Mustard seeds / rai">🫙</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Mustard Seeds (राई)</span>
-                    <span class="qty-badge" data-qty="0.5" data-sing="tbsp*" data-plur="tbsp*">½ tbsp*</span>
-                  </div>
-                  <div class="item-detail">Caption: <em>MUSTARD SEEDS 1/2 TBPS</em> (0:41); visually ~<span data-range="0.5,1" data-sing="small spice spoon" data-plur="small spice spoons">½–1 small spice spoon</span>.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-jeera" />
-                <span class="item-thumb" role="img" aria-label="Cumin / jeera seeds sizzling">🫙</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Cumin Seeds (जीरा)</span>
-                    <span class="qty-badge" data-qty="0.5" data-sing="tbsp*" data-plur="tbsp*">½ tbsp*</span>
-                  </div>
-                  <div class="item-detail">Caption: <em>JIRA SEEDS 1/2 TBPS</em> (0:46); visually ~<span data-range="0.5,1" data-sing="small spice spoon" data-plur="small spice spoons">½–1 small spice spoon</span>.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-garlic" />
-                <span class="item-thumb" role="img" aria-label="Crushed/minced garlic — 1 tbsp">🧄</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Garlic (लहसुन — peeled &amp; crushed)</span>
-                    <span class="qty-badge" data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span>
-                  </div>
-                  <div class="item-detail">Roughly <span data-range="5,6" data-round="1" data-sing="medium clove" data-plur="medium cloves">5–6 medium cloves</span> crushed or minced (caption: <em>GARLIC 1 TBPS</em> at 0:51).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-greenchili" />
-                <span class="item-thumb" role="img" aria-label="2 chopped green chilies in bowl">🌶️</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Green Chilies (हरी मिर्च) <span class="tag-visual">Visual Only</span></span>
-                    <span class="qty-badge" data-qty="2" data-sing="chili" data-plur="chilies">2 chilies</span>
-                  </div>
-                  <div class="item-detail">Finely sliced/chopped rounds (caption: <em>2 GREEN CHILIS</em> at 0:55; not in video description).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-curryleaves" />
-                <span class="item-thumb" role="img" aria-label="5–10 fresh curry leaves in bowl">🌿</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Fresh Curry Leaves (कड़ी पत्ता)</span>
-                    <span class="qty-badge" data-range="5,10" data-round="1" data-sep=" to " data-sing="leaf" data-plur="leaves">5 to 10 leaves</span>
-                  </div>
-                  <div class="item-detail">Rinsed and patted dry before adding to hot oil (caption: <em>5 TO 10 CURRY LEAVES</em> at 0:58).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-tomato" />
-                <span class="item-thumb" role="img" aria-label="1 finely chopped tomato">🍅</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Tomato (टमाटर — small pieces)</span>
-                    <span class="qty-badge" data-qty="1" data-sing="medium" data-plur="medium">1 medium</span>
-                  </div>
-                  <div class="item-detail">Small uniform dice for quick softening (caption: <em>1 CHOPPED TAMATO</em> at 1:03).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Ground Spices & Garnish -->
-        <div class="panel">
-          <div class="panel-title">🌶️ Powdered Spices, Salt &amp; Topping (मसाले और नमक)</div>
-          <ul class="checklist" data-group="ing">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-salt" />
-                <span class="item-thumb" role="img" aria-label="Salt on small blue spoon">🧂</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Salt (नमक)</span>
-                    <span class="qty-badge"><span data-qty="1" data-sing="tbsp*" data-plur="tbsp*">1 tbsp*</span> (to taste)</span>
-                  </div>
-                  <div class="item-detail">Caption: <em>1 TBPS SALT</em> (1:49); visually <span data-qty="1" data-sing="small salt spoon" data-plur="small salt spoons">1 small salt spoon</span> (~<span data-range="1,1.5" data-sing="tsp" data-plur="tsp">1–1½ tsp</span>).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-turmeric" />
-                <span class="item-thumb" role="img" aria-label="Turmeric powder / haldi">🫙</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Turmeric Powder (हल्दी)</span>
-                    <span class="qty-badge" data-qty="1" data-sing="tbsp*" data-plur="tbsp*">1 tbsp*</span>
-                  </div>
-                  <div class="item-detail">Caption: <em>TURMARIC 1 TBPS</em> (1:52); visually <span data-qty="1" data-sing="small spice spoon" data-plur="small spice spoons">1 small spice spoon</span> (~<span data-range="0.5,1" data-sing="tsp" data-plur="tsp">½–1 tsp</span>).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-chilipowder" />
-                <span class="item-thumb" role="img" aria-label="Red chili powder on spice spoon">🌶️</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Red Chili Powder (लाल मिर्च पाउडर)</span>
-                    <span class="qty-badge" data-qty="1" data-sing="tbsp*" data-plur="tbsp*">1 tbsp*</span>
-                  </div>
-                  <div class="item-detail">Caption: <em>CHILI POWDER 1 TBPS</em> (1:56); visually <span data-qty="1" data-sing="small spice spoon" data-plur="small spice spoons">1 small spice spoon</span> (~<span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span>; adjust to heat).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="ing-coriander" />
-                <span class="item-thumb" role="img" aria-label="Fresh chopped coriander garnish">🌿</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Fresh Coriander Leaves (हरा धनिया) <span class="tag-visual">Visual Only</span></span>
-                    <span class="qty-badge" data-qty="1" data-sing="small pinch" data-plur="small pinches">1 small pinch</span>
-                  </div>
-                  <div class="item-detail">Chopped fresh green leaves to sprinkle on top at the end (shown at 3:11 &amp; 0:00).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 2: TOOLS & UTENSILS
-         ============================================================ -->
-    <section class="section" id="tools">
-      <div class="section-header">
-        <div>
-          <div class="section-num">Section 02 · Kitchen Setup (बर्तन निकाल लो)</div>
-          <h2 class="section-title">Tools &amp; Utensils (बर्तन)</h2>
-        </div>
-        <div class="section-counter" id="tool-counter">0 / 11 ready</div>
-      </div>
-
-      <div class="group-grid">
-        <div class="panel">
-          <div class="panel-title">♨️ Main Cooker, Stove &amp; Spoon</div>
-          <ul class="checklist" data-group="tool">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-cooker" />
-                <span class="item-thumb" role="img" aria-label="Stainless steel pressure cooker with lid & whistle">🍲</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Pressure Cooker (कुकर · <span data-cooker-size="1">3–5 L</span>)</span>
-                  </div>
-                  <div class="item-detail">With rubber ring (गैसकेट), lid (ढक्कन), and whistle (सीटी) attached (0:33–2:56).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-stove" />
-                <span class="item-thumb" role="img" aria-label="Pressure cooker on gas stove burner">🔥</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Gas Stove (गैस चूल्हा)</span>
-                  </div>
-                  <div class="item-detail">Medium flame (मीडियम आँच) for frying spices &amp; cooking; low-medium flame for final 1-minute boil.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-ladle" />
-                <span class="item-thumb" role="img" aria-label="Long-handled stainless steel cooking spoon/ladle">🥄</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Long Cooking Spoon (करछी / बड़ा चम्मच)</span>
-                  </div>
-                  <div class="item-detail">For frying tomatoes (1:10), mixing water &amp; spices (1:40, 2:00), lightly mashing khichdi (2:39), and serving into bowl (2:58).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <div class="panel">
-          <div class="panel-title">🥣 Measuring, Washing &amp; Small Bowls (कटोरियाँ)</div>
-          <ul class="checklist" data-group="tool">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-mixbowl" />
-                <span class="item-thumb" role="img" aria-label="Medium stainless steel mixing/washing bowl">🥣</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Medium Steel Washing Bowl (बड़ा कटोरा / पतीला)</span>
-                  </div>
-                  <div class="item-detail">For combining, rubbing, washing, and draining the rice &amp; मूंग दाल (0:05–0:32, 1:26).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-meas-cups" />
-                <span class="item-thumb" role="img" aria-label="Measuring cup 1 cup & 1/2 cup">🥄</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Measuring Cups (नापने के कप — 1 cup &amp; ½ cup)</span>
-                  </div>
-                  <div class="item-detail">Green plastic measuring cups used for <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice &amp; <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> मूंग दाल (0:05–0:13).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-glass" />
-                <span class="item-thumb" role="img" aria-label="Stainless steel drinking glass/tumbler">💧</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Steel Drinking Glass (स्टील का गिलास · ~250 ml)</span>
-                  </div>
-                  <div class="item-detail">Used to pour rinsing water (0:15) and measure <span data-qty="2">2</span> + <span data-qty="2">2</span> glasses of cooking water (1:33, 2:31).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-spicespoons" />
-                <span class="item-thumb" role="img" aria-label="Small masala spice spoon">🥄</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Small Spice Spoons (मसाले के छोटे चम्मच)</span>
-                  </div>
-                  <div class="item-detail">Small steel spice spoon (mustard, जीरा, turmeric, chili powder) &amp; small salt spoon (0:41, 1:49).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-katoris" />
-                <span class="item-thumb" role="img" aria-label="Small clear glass prep bowl / katori">🥣</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">5 Small Bowls (छोटी कटोरियाँ)</span>
-                  </div>
-                  <div class="item-detail">Hold pre-measured oil, garlic, chopped green chilies, curry leaves, and diced tomato (0:34–1:04).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <div class="panel">
-          <div class="panel-title">🔪 Cutting &amp; Serving Tools (काटने और परोसने के)</div>
-          <ul class="checklist" data-group="tool">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-knife" />
-                <span class="item-thumb" role="img" aria-label="Chef's knife and wooden chopping board">🔪</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Kitchen Knife &amp; Cutting Board (चाकू और बोर्ड) <span class="tag-prep">Prep First</span></span>
-                  </div>
-                  <div class="item-detail">To finely dice tomato, slice green chilies, mince garlic, and chop fresh coriander before cooking.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-strainer" />
-                <span class="item-thumb" role="img" aria-label="Kitchen strainer / colander for draining grains">💧</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Strainer / Garlic Crusher (छलनी / कूटने वाला) <span class="tag-prep">Optional</span></span>
-                  </div>
-                  <div class="item-detail">Helps drain दाल-rice wash water cleanly without losing grains; mortar crushes garlic fast.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="tool-servebowl" />
-                <span class="item-thumb" role="img" aria-label="White serving bowl">🥣</span>
-                <div class="item-body">
-                  <div class="item-top">
-                    <span class="item-name">Serving Bowl (परोसने का बाउल)</span>
-                  </div>
-                  <div class="item-detail">Medium serving bowl for plating and garnishing the finished khichdi (2:58–3:16).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 3: PRE-PREP (MISE EN PLACE)
-         ============================================================ -->
-    <section class="section" id="pre-prep">
-      <div class="section-header">
-        <div>
-          <div class="section-num">Section 03 · Do Before Turning On Gas (गैस जलाने से पहले)</div>
-          <h2 class="section-title">Prep Before Cooking (पहले से तैयारी)</h2>
-        </div>
-        <div class="section-counter" id="prep-counter">0 / 8 prepped</div>
-      </div>
-
-      <p style="color:var(--ink-muted); margin-bottom:16px; font-size:0.94rem;">
-        Once the oil is hot, spices go in quickly one after another (<code>0:41</code> → <code>1:03</code>). Finish all cutting (काटना), measuring (नापना), and washing (धोना) first so nothing burns (जले नहीं) on the gas.
-      </p>
-
-      <div class="preprep-grid">
-        <!-- Pre-Prep Card 1: Cutting & Chopping -->
-        <div class="preprep-card">
-          <div class="preprep-head">
-            <span class="preprep-badge">PREP A · CUTTING (काटना)</span>
-          </div>
-          <h3>Cut &amp; Crush Fresh Items (काटना और कूटना)</h3>
-          <ul class="checklist" data-group="prep">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-garlic" />
-                <span class="item-thumb" role="img" aria-label="Finely minced/chopped garlic in bowl">🧄</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Crush or chop garlic (लहसुन कूटना / काटना) (<span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span>)</span></div>
-                  <div class="item-detail">Peel (छील लो) <span data-range="5,6" data-round="1" data-sing="clove" data-plur="cloves">5–6 garlic cloves (लहसुन की कलियाँ)</span>, crush or chop very small, and keep in a small bowl (कटोरी).</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-chili" />
-                <span class="item-thumb" role="img" aria-label="Sliced green chilies ready in prep bowl">🌶️</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Cut <span data-qty="2" data-sing="green chili" data-plur="green chilies">2 green chilies</span> (हरी मिर्च काटो)</span></div>
-                  <div class="item-detail">Wash, remove stems, slice into small thin rounds, and place in a small prep bowl.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-tomato" />
-                <span class="item-thumb" role="img" aria-label="Finely diced tomato ready in prep bowl">🍅</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Chop <span data-qty="1" data-sing="medium tomato" data-plur="medium tomatoes">1 medium tomato</span> (टमाटर बारीक काटो)</span></div>
-                  <div class="item-detail">Wash, core, chop into small even cubes (~½ cm), and transfer to a small prep bowl.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-herbs" />
-                <span class="item-thumb" role="img" aria-label="Fresh coriander (cilantro) leaves ready to rinse & chop">🌿</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Wash curry leaves &amp; chop coriander (कड़ी पत्ता और हरा धनिया)</span></div>
-                  <div class="item-detail">Rinse <span data-range="5,10" data-round="1" data-sing="curry leaf" data-plur="curry leaves">5–10 curry leaves</span> and pat dry (prevents oil splatter). Wash &amp; chop fresh coriander leaves for final garnish.</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Pre-Prep Card 2: Measuring & Stationing -->
-        <div class="preprep-card">
-          <div class="preprep-head">
-            <span class="preprep-badge">PREP B · MEASURING (नापना)</span>
-          </div>
-          <h3>Keep Oil, Spices &amp; Water Ready (तेल, मसाले और पानी)</h3>
-          <ul class="checklist" data-group="prep">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-oil" />
-                <span class="item-thumb" role="img" aria-label="3 tbsp oil pre-measured in small glass bowl">🫙</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Measure <span data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span> oil into a small bowl</span></div>
-                  <div class="item-detail">Ready to pour cleanly into the dry pressure cooker.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-spices" />
-                <span class="item-thumb" role="img" aria-label="Spice spoon & spices staged next to stove">🫙</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Keep spice box open nearby (मसाले का डिब्बा पास रखो)</span></div>
-                  <div class="item-detail">Keep mustard seeds, जीरा, salt, turmeric powder, and red chili powder open with spice spoons within arm's reach.</div>
-                </div>
-              </label>
-            </li>
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-water" />
-                <span class="item-thumb" role="img" aria-label="Steel drinking glass pouring water">💧</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Ready drinking glass &amp; water supply</span></div>
-                  <div class="item-detail">You'll pour <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> before sealing the cooker and <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> after pressure cooking (warm water works great for batch 2).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Pre-Prep Card 3: Grains & Washing (on camera) -->
-        <div class="preprep-card">
-          <div class="preprep-head">
-            <span class="preprep-badge">PREP C · WASHING (धोना)</span>
-          </div>
-          <h3>Wash Rice &amp; दाल (चावल और दाल धो लो)</h3>
-          <ul class="checklist" data-group="prep">
-            <li>
-              <label class="check-item">
-                <input type="checkbox" data-key="prep-wash" />
-                <span class="item-thumb" role="img" aria-label="Animated preview: measuring, washing & draining rice and dal (0:05–0:31)">💧</span>
-                <div class="item-body">
-                  <div class="item-top"><span class="item-name">Measure, wash &amp; drain <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice + <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> दाल</span></div>
-                  <div class="item-detail">Shown on camera in Steps 1–4 below (<code>0:05–0:33</code>). Rinse 2–3 times until water runs less cloudy; no long pre-soak is used in the video (resting drained while oil heats &amp; tempering cooks is enough).</div>
-                </div>
-              </label>
-            </li>
-          </ul>
-          
-              <div class="video-box" style="margin-top:4px;">
-            <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-            <div class="video-bar">
-              
-              <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=5" target="_blank" rel="noopener">Open clip on YouTube ↗</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         SECTION 4 & 5: STEP-BY-STEP FLOW DIAGRAM + PARALLEL LANES
-         ============================================================ -->
-    <section class="section" id="flow-diagram">
-      <div class="section-header">
-        <div>
-          <div class="section-num">Section 04 · Interactive Line / Flow Diagram</div>
-          <h2 class="section-title">Step-by-Step Cooking Process &amp; Parallel Lanes</h2>
-        </div>
-        <div class="section-counter">27 Steps · 0:05 → 3:19</div>
-      </div>
-
-      <div class="note-box" style="margin-bottom:22px;"><strong>Watch each step:</strong> This channel does not let its videos play on other websites. The red <strong>YouTube @ mm:ss ↗</strong> button under each step opens that exact second on YouTube.</div>
-
-      <!-- Bird's-Eye Mini-Map -->
+    <section class="section" id="ingredients"><div class="section-header"><div><div class="section-num">Section 01 · Gather First</div><h2 class="section-title">Ingredients Needed (सामग्री)</h2></div><div class="section-counter" id="ing-counter">0 / 22 gathered</div></div>
+      <div class="group-grid"><div class="panel"><div class="panel-title">Rice and दाल</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="i1" /><span class="item-thumb" aria-hidden="true">🍚</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Small-grain rice (चावल)</span><span class="qty-badge"><span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span></span></div><div class="item-detail">washed</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i2" /><span class="item-thumb" aria-hidden="true">🫘</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Yellow moong dal (मूंग दाल)</span><span class="qty-badge"><span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span></span></div><div class="item-detail">washed with the rice</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i3" /><span class="item-thumb" aria-hidden="true">💧</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Water (पानी)</span><span class="qty-badge"><span data-qty="6" data-sing="cup" data-plur="cups">6 cups</span></span></div><div class="item-detail"></div></div></label></li></ul></div><div class="panel"><div class="panel-title">Vegetables and मसाला</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="i4" /><span class="item-thumb" aria-hidden="true">🫗</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Oil (तेल)</span><span class="qty-badge"><span data-qty="4" data-sing="tbsp" data-plur="tbsp">4 tbsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i5" /><span class="item-thumb" aria-hidden="true">🫙</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Asafoetida (हींग)</span><span class="qty-badge"><span data-qty="0.25" data-sing="tsp" data-plur="tsp">¼ tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i6" /><span class="item-thumb" aria-hidden="true">🫙</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Cumin seeds (जीरा)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i7" /><span class="item-thumb" aria-hidden="true">🫚</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Ginger (अदरक)</span><span class="qty-badge"><span data-qty="2" data-sing="inch" data-plur="inches">2 inches</span></span></div><div class="item-detail">chopped fine</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i8" /><span class="item-thumb" aria-hidden="true">🧄</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Garlic (लहसुन)</span><span class="qty-badge"><span data-qty="6" data-sing="clove" data-plur="cloves">6 cloves</span></span></div><div class="item-detail">chopped</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i9" /><span class="item-thumb" aria-hidden="true">🌿</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Curry leaves (कड़ी पत्ता)</span><span class="qty-badge"><span data-range="12,15" data-round="1" data-sep="–">12–15</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i10" /><span class="item-thumb" aria-hidden="true">🧅</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Onions (प्याज़)</span><span class="qty-badge"><span data-qty="2">2</span></span></div><div class="item-detail">sliced</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i11" /><span class="item-thumb" aria-hidden="true">🍅</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Large tomato (टमाटर)</span><span class="qty-badge"><span data-qty="1">1</span></span></div><div class="item-detail">chopped</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i12" /><span class="item-thumb" aria-hidden="true">🌶️</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Green chillies (हरी मिर्च)</span><span class="qty-badge"><span data-range="1,2" data-round="1" data-sep="–">1–2</span></span></div><div class="item-detail">broken in half</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i13" /><span class="item-thumb" aria-hidden="true">🥔</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Medium potatoes (आलू)</span><span class="qty-badge"><span data-qty="2">2</span></span></div><div class="item-detail">peeled and cubed</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i14" /><span class="item-thumb" aria-hidden="true">🫛</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Green peas (मटर)</span><span class="qty-badge"><span data-qty="0.33" data-sing="cup" data-plur="cups">⅓ cup</span></span></div><div class="item-detail">fresh or frozen</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i15" /><span class="item-thumb" aria-hidden="true">🫙</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Turmeric (हल्दी)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i16" /><span class="item-thumb" aria-hidden="true">🌶️</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Red chilli powder (लाल मिर्च)</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i17" /><span class="item-thumb" aria-hidden="true">🫙</span>
+<div class="item-body"><div class="item-top"><span class="item-name">गरम मसाला</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i18" /><span class="item-thumb" aria-hidden="true">🧂</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Salt (नमक)</span></div><div class="item-detail">to taste</div></div></label></li></ul></div><div class="panel"><div class="panel-title">तड़का on top (optional)</div><ul class="checklist" data-group="ing"><li><label class="check-item"><input type="checkbox" data-key="i19" /><span class="item-thumb" aria-hidden="true">🫗</span>
+<div class="item-body"><div class="item-top"><span class="item-name">घी</span><span class="qty-badge"><span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i20" /><span class="item-thumb" aria-hidden="true">🧄</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Garlic for the तड़का (लहसुन)</span><span class="qty-badge"><span data-qty="4" data-sing="clove" data-plur="cloves">4 cloves</span></span></div><div class="item-detail">chopped fine</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i21" /><span class="item-thumb" aria-hidden="true">🌿</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Curry leaves for the तड़का (कड़ी पत्ता)</span><span class="qty-badge"><span data-qty="8">8</span></span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="i22" /><span class="item-thumb" aria-hidden="true">🌿</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Coriander leaves (हरा धनिया)</span></div><div class="item-detail">chopped</div></div></label></li></ul></div></div></section>
+    <section class="section" id="tools"><div class="section-header"><div><div class="section-num">Section 02 · Kitchen Setup</div><h2 class="section-title">Tools (बर्तन)</h2></div><div class="section-counter" id="tool-counter">0 / 4 ready</div></div>
+      <div class="group-grid"><div class="panel"><div class="panel-title">For the stove (गैस के लिए)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="t1" /><span class="item-thumb" aria-hidden="true">🍲</span><div class="item-body"><div class="item-top"><span class="item-name">Pressure cooker</span></div><div class="item-detail">Size: <span data-cooker-size="1">3–5 L</span></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="t2" /><span class="item-thumb" aria-hidden="true">🍳</span><div class="item-body"><div class="item-top"><span class="item-name">Small pan for the तड़का (पतीला)</span></div><div class="item-detail"></div></div></label></li></ul></div><div class="panel"><div class="panel-title">For cutting and mixing (काटना, मिलाना)</div><ul class="checklist" data-group="tool"><li><label class="check-item"><input type="checkbox" data-key="t3" /><span class="item-thumb" aria-hidden="true">🔪</span><div class="item-body"><div class="item-top"><span class="item-name">Knife and board (चाकू)</span></div><div class="item-detail"></div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="t4" /><span class="item-thumb" aria-hidden="true">🥣</span><div class="item-body"><div class="item-top"><span class="item-name">Mixing bowl (कटोरा)</span></div><div class="item-detail"></div></div></label></li></ul></div></div></section>
+    <section class="section" id="pre-prep"><div class="section-header"><div><div class="section-num">Section 03 · Before Turning On the Gas</div><h2 class="section-title">Prep First (पहले से तैयारी)</h2></div><div class="section-counter" id="prep-counter">0 / 10 prepped</div></div>
+      <div class="preprep-grid"><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">💧 Wash &amp; soak</span></div><h3>Wash and soak (धोना और भिगोना)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="p1" /><span class="item-thumb" aria-hidden="true">🍚</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Small-grain rice (चावल)</span><span class="qty-badge"><span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span></span></div><div class="item-detail">Washed</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p2" /><span class="item-thumb" aria-hidden="true">🫘</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Yellow moong dal (मूंग दाल)</span><span class="qty-badge"><span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span></span></div><div class="item-detail">Washed with the rice</div></div></label></li></ul></div><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">🔪 Cut &amp; crush</span></div><h3>Cut and crush (काटना और कूटना)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="p3" /><span class="item-thumb" aria-hidden="true">🫚</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Ginger (अदरक)</span><span class="qty-badge"><span data-qty="2" data-sing="inch" data-plur="inches">2 inches</span></span></div><div class="item-detail">Chopped fine</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p4" /><span class="item-thumb" aria-hidden="true">🧄</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Garlic (लहसुन)</span><span class="qty-badge"><span data-qty="6" data-sing="clove" data-plur="cloves">6 cloves</span></span></div><div class="item-detail">Chopped</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p5" /><span class="item-thumb" aria-hidden="true">🧅</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Onions (प्याज़)</span><span class="qty-badge"><span data-qty="2">2</span></span></div><div class="item-detail">Sliced</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p6" /><span class="item-thumb" aria-hidden="true">🍅</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Large tomato (टमाटर)</span><span class="qty-badge"><span data-qty="1">1</span></span></div><div class="item-detail">Chopped</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p7" /><span class="item-thumb" aria-hidden="true">🥔</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Medium potatoes (आलू)</span><span class="qty-badge"><span data-qty="2">2</span></span></div><div class="item-detail">Peeled and cubed</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p8" /><span class="item-thumb" aria-hidden="true">🧄</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Garlic for the तड़का (लहसुन)</span><span class="qty-badge"><span data-qty="4" data-sing="clove" data-plur="cloves">4 cloves</span></span></div><div class="item-detail">Chopped fine</div></div></label></li><li><label class="check-item"><input type="checkbox" data-key="p9" /><span class="item-thumb" aria-hidden="true">🌿</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Coriander leaves (हरा धनिया)</span></div><div class="item-detail">Chopped</div></div></label></li></ul></div><div class="preprep-card"><div class="preprep-head"><span class="preprep-badge">🥄 Measure</span></div><h3>Measure (नापना)</h3><ul class="checklist" data-group="prep"><li><label class="check-item"><input type="checkbox" data-key="p10" /><span class="item-thumb" aria-hidden="true">🥄</span>
+<div class="item-body"><div class="item-top"><span class="item-name">Dry spices and salt (सूखे मसाले)</span></div><div class="item-detail">Keep in small bowls (कटोरी): <span data-qty="0.25" data-sing="tsp" data-plur="tsp">¼ tsp</span> asafoetida, <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> cumin seeds, <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> turmeric, <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> red chilli powder, <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> गरम मसाला.</div></div></label></li></ul></div></div></section>
+    <section class="section" id="flow-diagram"><div class="section-header"><div><div class="section-num">Section 04 · Follow the Line</div><h2 class="section-title">Step-by-Step Cooking (बनाने का तरीका)</h2></div><div class="section-counter">16 steps</div></div>
+      <div class="note-box" style="margin-bottom:22px;"><strong>Watch each step:</strong> play the YouTube clip under a step to see that part of the video. The red <strong>YouTube @ mm:ss ↗</strong> button opens that second on YouTube.</div>
       <!-- map --><style>
 .glance h3 { margin:0 0 4px; font-size:1.15rem; }
 .glance-key { margin:0 0 14px; font-size:.92rem; color:var(--ink-muted, #665a50); }
@@ -2045,1092 +1484,103 @@
 .glance-also .glance-n { background:#1d4ed8; }
 .step-node { scroll-margin-top:66px; }
 @media (min-width:861px) { .glance-long { columns:2; column-gap:32px; } }
-</style><div class="flow-overview glance"><h3>All 27 steps at a glance</h3><p class="glance-key">Go from 1 to 27. Tap a step to open it. 🔥 means it is done on the gas.</p><div class="glance-long"><div class="glance-part"><h4>Measure &amp; Wash Rice + दाल</h4><a href="#step-1"><span class="glance-n">1</span><span class="glance-t">Measure &amp; add <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice</span></a><a href="#step-2"><span class="glance-n">2</span><span class="glance-t">Measure &amp; add <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> yellow moong dal</span></a><a href="#step-3"><span class="glance-n">3</span><span class="glance-t">Wash rice &amp; मूंग दाल well with water</span></a><a href="#step-4"><span class="glance-n">4</span><span class="glance-t">Pour out the dirty water &amp; keep aside</span></a><a href="#step-5"><span class="glance-n">5</span><span class="glance-t">Pour <span data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span> oil (तेल) in cooker &amp; heat it</span><span title="On the gas" aria-label="on the gas">🔥</span></a><div class="glance-also"><p>At the same time, while step 5 is going on:</p><a href="#together-1"><span class="glance-n" aria-hidden="true">+</span><span class="glance-t">Keep washed rice-दाल aside &amp; line up तड़का bowls</span></a></div></div><div class="glance-part"><h4>Hot Oil Spice Mix (तड़का) &amp; Tomato</h4><a href="#step-6"><span class="glance-n">6</span><span class="glance-t">Add <span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> mustard seeds (राई) &amp; let them pop</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-7"><span class="glance-n">7</span><span class="glance-t">Add <span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> cumin seeds (जीरा) &amp; let sizzle</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-8"><span class="glance-n">8</span><span class="glance-t">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> crushed garlic</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-9"><span class="glance-n">9</span><span class="glance-t">Add <span data-qty="2" data-sing="chopped green chili" data-plur="chopped green chilies">2 chopped green chilies</span></span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-10"><span class="glance-n">10</span><span class="glance-t">Add <span data-range="5,10" data-round="1" data-sep=" to ">5 to 10</span> fresh curry leaves</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-11"><span class="glance-n">11</span><span class="glance-t">Add <span data-qty="1" data-sing="finely chopped tomato" data-plur="finely chopped tomatoes">1 chopped tomato</span></span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-12"><span class="glance-n">12</span><span class="glance-t">Mix &amp; fry the tomatoes with hot oil spices</span><span title="On the gas" aria-label="on the gas">🔥</span></a></div><div class="glance-part"><h4>Add Rice-दाल, Water, Spices (मसाले) &amp; Close Lid</h4><a href="#step-13"><span class="glance-n">13</span><span class="glance-t">Put washed दाल &amp; rice (चावल-दाल) into the cooker</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-14"><span class="glance-n">14</span><span class="glance-t">Pour <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> of water</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-15"><span class="glance-n">15</span><span class="glance-t">Stir well to mix rice, दाल, water &amp; तड़का</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-16"><span class="glance-n">16</span><span class="glance-t">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> salt</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-17"><span class="glance-n">17</span><span class="glance-t">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> turmeric powder</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-18"><span class="glance-n">18</span><span class="glance-t">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> red chili powder</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-19"><span class="glance-n">19</span><span class="glance-t">Mix well so all spices blend in</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-20"><span class="glance-n">20</span><span class="glance-t">Put lid on cooker &amp; lock it tight</span></a></div><div class="glance-part"><h4>Cook for 2 Whistles (2 सीटी) + Side Prep</h4><a href="#step-21"><span class="glance-n">21</span><span class="glance-t">Cook on gas for 2 whistles</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-22"><span class="glance-n">22</span><span class="glance-t">Let steam come out on its own, check whistle &amp; open lid</span></a><div class="glance-also"><p>At the same time, while you do steps 21–22:</p><a href="#together-2"><span class="glance-n" aria-hidden="true">+</span><span class="glance-t">Keep <span data-qty="2" data-sing="fresh glass" data-plur="fresh glasses">2 fresh glasses</span> of water (पानी) ready</span></a><a href="#together-3"><span class="glance-n" aria-hidden="true">+</span><span class="glance-t">Keep chopped coriander (हरा धनिया) &amp; serving bowl ready</span></a></div></div><div class="glance-part"><h4>Add More Water &amp; Boil Without Lid</h4><a href="#step-23"><span class="glance-n">23</span><span class="glance-t">Add <span data-qty="2" data-sing="more glass" data-plur="more glasses">2 more glasses</span> of water (पानी) to cooked khichdi</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-24"><span class="glance-n">24</span><span class="glance-t">Mix well &amp; lightly mash until smooth</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-25"><span class="glance-n">25</span><span class="glance-t">Boil without lid for 1 minute</span><span title="On the gas" aria-label="on the gas">🔥</span></a><div class="glance-also"><p>At the same time, while step 25 is going on:</p><a href="#together-4"><span class="glance-n" aria-hidden="true">+</span><span class="glance-t">Keep serving bowl &amp; coriander (धनिया) right next to the gas</span></a></div></div><div class="glance-part"><h4>Put in Bowl, Add Coriander (धनिया) &amp; Serve</h4><a href="#step-26"><span class="glance-n">26</span><span class="glance-t">Turn off gas &amp; scoop hot khichdi into bowl</span></a><a href="#step-27"><span class="glance-n">27</span><span class="glance-t">Sprinkle fresh coriander (हरा धनिया) on top &amp; serve hot</span></a></div></div></div><!-- /map -->
-      <div class="flowchart">
-
-        <!-- ================= PHASE 1 ================= -->
-        <div class="phase-banner" id="phase-1">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 1 · Measure &amp; Wash Rice + दाल (चावल-दाल धोना) <span class="phase-time">0:05 – 0:33</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 1 -->
-        <article class="step-node" data-step="1" id="step-1">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 1</span>
-                
-                <span class="station-pill station-prep">🥣 Mixing Bowl</span>
-              </div>
-              <h3 class="step-title">Measure &amp; add <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice (चावल)</h3>
-              <p class="step-desc">Scoop <strong><span data-qty="1" data-sing="level cup" data-plur="level cups">1 level cup</span> of white rice</strong> using a 1-cup measuring cup and pour it into a clean medium stainless steel mixing bowl.</p><img class="anim-pic" src="media/anim/add-c-rice-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Measure &amp; add 1 cup rice">
-              <div class="step-caption-quote">On-screen caption: “RICE 1 CUP”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="1" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=5" target="_blank" rel="noopener">YouTube @ 0:05 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 2 -->
-        <article class="step-node" data-step="2" id="step-2">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 2</span>
-                
-                <span class="station-pill station-prep">🥣 Mixing Bowl</span>
-              </div>
-              <h3 class="step-title">Measure &amp; add <span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> yellow moong dal (पीली मूंग दाल)</h3>
-              <p class="step-desc">Measure <strong><span data-qty="0.5" data-sing="cup" data-plur="cups">½ cup</span> split yellow moong dal</strong> using a ½-cup measuring cup and pour it directly on top of the rice in the same stainless steel bowl.</p><img class="anim-pic" src="media/anim/add-c-dal-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Measure &amp; add ½ cup yellow moong dal">
-              <div class="step-caption-quote">On-screen caption: “MUG DAL 1/2 CUP”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="2" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=9" target="_blank" rel="noopener">YouTube @ 0:09 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 3 -->
-        <article class="step-node" data-step="3" id="step-3">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 3</span>
-                
-                <span class="station-pill station-prep">💧 Sink / Bowl</span>
-              </div>
-              <h3 class="step-title">Wash rice &amp; मूंग दाल well with water (अच्छे से धो लो)</h3>
-              <p class="step-desc">Pour ~<span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> of clean water over the rice and मूंग दाल. Use your hand to swirl and gently rub the grains together to release surface starch and dust until the water turns milky.</p><img class="anim-pic" src="media/anim/wash-c-rice-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Wash rice &amp; moong dal well with water">
-              <div class="step-cue"><strong>Visual Cue:</strong> Repeat rinsing 2–3 times until the wash water looks noticeably clearer.</div>
-              <div class="step-caption-quote">On-screen caption: “WASH WELL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="3" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=15" target="_blank" rel="noopener">YouTube @ 0:15 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 4 -->
-        <article class="step-node" data-step="4" id="step-4">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 4</span>
-                
-                <span class="station-pill station-prep">🥣 Drained &amp; Ready</span>
-              </div>
-              <h3 class="step-title">Pour out the dirty water &amp; keep aside (पानी छान दो)</h3>
-              <p class="step-desc">Tilt the bowl (or use a fine strainer) to pour off all cloudy rinse water, leaving moist, freshly washed rice and मूंग दाल in the steel bowl ready for the cooker.</p><img class="anim-pic" src="media/anim/drain-c-dal-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Pour out the dirty water &amp; keep aside">
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="4" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=29" target="_blank" rel="noopener">YouTube @ 0:29 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- ================= PARALLEL BLOCK 1 ================= -->
-        <div class="parallel-block" id="parallel-1">
-          <div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
-          <div class="parallel-header-badge">⚡ Happening Together 1 · Heat Oil While Keeping तड़का Bowls Ready (~1–2 मिनट)</div>
-          <svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="239,46 251,46 245,54" fill="#c2410c" />
-            <polygon points="749,46 761,46 755,54" fill="#1d4ed8" />
-          </svg>
-
-          <div class="parallel-lanes">
-            <!-- Left Lane: Stove -->
-            <div class="lane lane-stove">
-              <div class="lane-title">
-                <span>🔥 Lane A · Stove / Pressure Cooker</span>
-                <span class="lane-sync">0:33 – 0:41</span>
-              </div>
-              <article class="step-node" data-step="5" id="step-5">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num">STEP 5</span>
-                      
-                      <span class="station-pill station-stove">🔥 Medium Heat</span>
-                    </div>
-                    <h3 class="step-title">Pour <span data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span> oil (तेल) in cooker &amp; heat it</h3>
-                    <p class="step-desc">Place the dry stainless steel pressure cooker on a medium gas burner. Pour in <strong><span data-qty="3" data-sing="tbsp" data-plur="tbsp">3 tbsp</span> cooking oil</strong> from the prep bowl and warm it up.</p><img class="anim-pic" src="media/anim/pour-s-x-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Pour 3 tbsp oil  in cooker &amp; heat it">
-                    <div class="step-cue"><strong>How to check if oil is hot (0:36):</strong> Hold your hand 3–4 inches above the cooker—when it feels nicely warm (गरम), the oil is ready.</div>
-                    <div class="step-caption-quote">On-screen caption: “OIL 3 TBPS”</div>
-                    <div class="step-actions">
-                      <label class="done-toggle"><input type="checkbox" data-step-check="5" /> Mark step done</label>
-                    </div>
-                  </div>
-                  <div class="step-media-row">
-              
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=33" target="_blank" rel="noopener">YouTube @ 0:33 ↗</a>
-                    </div>
-                  </div>
-            </div>
-          </div>
-              </article>
-            </div>
-
-            <!-- Right Lane: Counter (Parallel) -->
-            <div class="lane lane-counter">
-              <div class="lane-title">
-                <span>🔪 Lane B · Counter (In Parallel While Oil Heats)</span>
-                <span class="lane-sync">Concurrent</span>
-              </div>
-              <article class="step-node" id="together-1">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num" style="background:var(--parallel);">PARALLEL B1</span>
-                      <span class="station-pill station-counter">⏱️ While Oil Warms</span>
-                    </div>
-                    <h3 class="step-title">Keep washed rice-दाल aside &amp; line up तड़का bowls (कटोरियाँ पास रखो)</h3>
-                    <p class="step-desc">Let the washed rice &amp; दाल sit in the bowl while the oil heats up. Keep your mustard seeds (राई), cumin (जीरा), garlic (लहसुन), green chilies (हरी मिर्च), curry leaves (कड़ी पत्ता), and tomato (टमाटर) lined up next to the gas so you can drop them in quickly without anything burning (जले नहीं).</p><img class="anim-pic" src="media/anim/ready-c-rice-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Keep washed rice-dal aside &amp; line up tadka bowls">
-                    <div class="step-cue"><strong>Quick Tip:</strong> If you still need to finish dicing the tomato, do it right now while the oil comes up to temperature!</div>
-                  </div>
-                  <div class="step-media-row">
-                    
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=51" target="_blank" rel="noopener">YouTube @ 0:51 ↗</a>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="493,45 507,45 500,54" fill="#d97706" />
-          </svg>
-        </div>
-
-        <!-- ================= PHASE 2 ================= -->
-        <div class="phase-banner" id="phase-2">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 2 · Hot Oil Spice Mix (तड़का) &amp; Tomato <span class="phase-time">0:41 – 1:25</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 6 -->
-        <article class="step-node" data-step="6" id="step-6">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 6</span>
-                
-                <span class="station-pill station-stove">🔥 Hot Oil</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> mustard seeds (राई) &amp; let them pop (चटकने दो)</h3>
-              <p class="step-desc">Drop <strong><span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> mustard seeds</strong> (visually ~<span data-range="0.5,1" data-sing="small spice spoon" data-plur="small spice spoons">½–1 small spice spoon</span>) into the hot oil and pause a few seconds until they pop and crackle fully.</p><img class="anim-pic" src="media/anim/sprinkle-s-seeds-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add ½ tbsp mustard seeds  &amp; let them pop">
-              <div class="step-cue"><strong>Visual Cue:</strong> Wait a few seconds until the seeds jump and pop (चटकना)—if they don’t pop, they taste bitter (कड़वा).</div>
-              <div class="step-caption-quote">On-screen caption: “MUSTARD SEEDS 1/2 TBPS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="6" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=41" target="_blank" rel="noopener">YouTube @ 0:41 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 7 -->
-        <article class="step-node" data-step="7" id="step-7">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 7</span>
-                
-                <span class="station-pill station-stove">🔥 Hot Oil (तड़का)</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> cumin seeds (जीरा) &amp; let sizzle (तड़कने दो)</h3>
-              <p class="step-desc">Add <strong><span data-qty="0.5" data-sing="tbsp" data-plur="tbsp">½ tbsp</span> cumin seeds</strong> (visually ~<span data-range="0.5,1" data-sing="small spice spoon" data-plur="small spice spoons">½–1 small spice spoon</span>) right after mustard seeds pop. Let them fizz and turn fragrant golden-brown (~3–4 seconds).</p><img class="anim-pic" src="media/anim/sprinkle-s-seeds-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add ½ tbsp cumin seeds  &amp; let sizzle">
-              <div class="step-caption-quote">On-screen caption: “JIRA SEEDS 1/2 TBPS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="7" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=46" target="_blank" rel="noopener">YouTube @ 0:46 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 8 -->
-        <article class="step-node" data-step="8" id="step-8">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 8</span>
-                
-                <span class="station-pill station-stove">🔥 Fresh Items (तड़का)</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> crushed garlic (लहसुन)</h3>
-              <p class="step-desc">Tip in <strong><span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> finely chopped or crushed garlic</strong> from the prep bowl into the sizzling seeds so it immediately releases aroma without browning too dark.</p><img class="anim-pic" src="media/anim/add-s-garlic-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 1 tbsp crushed garlic">
-              <div class="step-caption-quote">On-screen caption: “GARLIC 1 TBPS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="8" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=51" target="_blank" rel="noopener">YouTube @ 0:51 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 9 -->
-        <article class="step-node" data-step="9" id="step-9">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 9</span>
-                
-                <span class="station-pill station-stove">🔥 Fresh Items (तड़का)</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="2" data-sing="chopped green chili" data-plur="chopped green chilies">2 chopped green chilies</span> (हरी मिर्च)</h3>
-              <p class="step-desc">Add the <strong><span data-qty="2" data-sing="finely sliced green chili" data-plur="finely sliced green chilies">2 finely sliced green chilies</span></strong> right over the garlic to infuse fresh heat into the oil.</p><img class="anim-pic" src="media/anim/add-s-garlic-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 2 chopped green chilies">
-              <div class="step-caption-quote">On-screen caption: “2 GREEN CHILIS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="9" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=55" target="_blank" rel="noopener">YouTube @ 0:55 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 10 -->
-        <article class="step-node" data-step="10" id="step-10">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 10</span>
-                
-                <span class="station-pill station-stove">🔥 Fresh Items (तड़का)</span>
-              </div>
-              <h3 class="step-title">Add <span data-range="5,10" data-round="1" data-sep=" to ">5 to 10</span> fresh curry leaves (कड़ी पत्ता)</h3>
-              <p class="step-desc">Drop in <strong><span data-range="5,10" data-round="1">5–10</span> dry curry leaves (कड़ी पत्ता)</strong> from the small bowl and let them crackle in the hot oil (तड़का) for ~3 seconds.</p><img class="anim-pic" src="media/anim/add-s-leaf-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 5 to 10 fresh curry leaves">
-              <div class="step-caption-quote">On-screen caption: “5 TO 10 CURRY LEAVES”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="10" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=58" target="_blank" rel="noopener">YouTube @ 0:58 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 11 -->
-        <article class="step-node" data-step="11" id="step-11">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 11</span>
-                
-                <span class="station-pill station-stove">🔥 Light Fry (भूनो)</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="1" data-sing="finely chopped tomato" data-plur="finely chopped tomatoes">1 chopped tomato</span> (टमाटर)</h3>
-              <p class="step-desc">Drop the <strong><span data-qty="1" data-sing="finely diced tomato" data-plur="finely diced tomatoes">1 chopped tomato</span> (टमाटर)</strong> straight into the hot oil spice mix (तड़का). The juice from the tomato stops the garlic (लहसुन) from burning.</p><img class="anim-pic" src="media/anim/add-s-tomato-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 1 chopped tomato">
-              <div class="step-caption-quote">On-screen caption: “1 CHOPPED TAMATO”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="11" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=63" target="_blank" rel="noopener">YouTube @ 1:03 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 12 -->
-        <article class="step-node" data-step="12" id="step-12">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 12</span>
-                
-                <span class="station-pill station-stove">🥄 Stir &amp; Fry (भूनो)</span>
-              </div>
-              <h3 class="step-title">Mix &amp; fry the tomatoes with hot oil spices (अच्छे से भूनो)</h3>
-              <p class="step-desc">Use the long cooking spoon (करछी) to stir for about 30–60 seconds so the tomatoes mix well with the hot oil spices (तड़का), garlic, chilies, and curry leaves until slightly soft (हल्का नरम).</p><img class="anim-pic" src="media/anim/stir-s-tomato-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Mix &amp; fry the tomatoes with hot oil spices">
-              <div class="step-cue"><strong>Visual Cue:</strong> Tomato pieces look soft and shiny; the raw smell of garlic (कच्चापन) goes away.</div>
-              <div class="step-caption-quote">On-screen caption: “MIX WELL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="12" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=69" target="_blank" rel="noopener">YouTube @ 1:09 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- ================= PHASE 3 ================= -->
-        <div class="phase-banner" id="phase-3">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 3 · Add Rice-दाल, Water, Spices (मसाले) &amp; Close Lid <span class="phase-time">1:25 – 2:15</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 13 -->
-        <article class="step-node" data-step="13" id="step-13">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 13</span>
-                
-                <span class="station-pill station-stove">🍲 Cooker</span>
-              </div>
-              <h3 class="step-title">Put washed दाल &amp; rice (चावल-दाल) into the cooker</h3>
-              <p class="step-desc">Scoop all of the washed, drained <strong>मूंग दाल and rice</strong> from the steel mixing bowl right on top of the fried tomato spice mix (तड़का).</p><img class="anim-pic" src="media/anim/add-s-dal-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Put washed dal &amp; rice  into the cooker">
-              <div class="step-caption-quote">On-screen caption: “DAL AND RICE”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="13" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=85" target="_blank" rel="noopener">YouTube @ 1:25 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 14 -->
-        <article class="step-node" data-step="14" id="step-14">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 14</span>
-                
-                <span class="station-pill station-stove">💧 Add Liquid</span>
-              </div>
-              <h3 class="step-title">Pour <span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> of water (पानी)</h3>
-              <p class="step-desc">Pour <strong><span data-qty="2" data-sing="full steel glass" data-plur="full steel glasses">2 full steel glasses</span> of water</strong> (~<span data-ml="500">500 ml</span> total) directly over the दाल and rice inside the pressure cooker (1st glass at 1:33, 2nd glass at 1:36).</p><img class="anim-pic" src="media/anim/pour-s-x-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Pour 2 glasses of water">
-              <div class="step-caption-quote">On-screen caption: “WATER 2 GLASS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="14" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=93" target="_blank" rel="noopener">YouTube @ 1:33 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 15 -->
-        <article class="step-node" data-step="15" id="step-15">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 15</span>
-                
-                <span class="station-pill station-stove">🥄 Stir</span>
-              </div>
-              <h3 class="step-title">Stir well to mix rice, दाल, water &amp; तड़का (अच्छे से मिलाओ)</h3>
-              <p class="step-desc">Give the contents a thorough stir from the bottom up with the cooking spoon so no rice, दाल, or tomato bits remain stuck to the base of the cooker.</p><img class="anim-pic" src="media/anim/stir-s-rice-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Stir well to mix rice, dal, water &amp; tadka">
-              <div class="step-caption-quote">On-screen caption: “MIX WELL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="15" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=99" target="_blank" rel="noopener">YouTube @ 1:39 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 16 -->
-        <article class="step-node" data-step="16" id="step-16">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 16</span>
-                
-                <span class="station-pill station-stove">🧂 Season</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> salt (नमक — स्वाद अनुसार)</h3>
-              <p class="step-desc">Add <strong>salt</strong> across the top of the broth. The video labels <em>1 TBPS SALT</em> while visually scooping <span data-qty="1" data-sing="small blue salt spoon" data-plur="small blue salt spoons">1 small blue salt spoon</span> (~<span data-range="1,1.5" data-sing="tsp" data-plur="tsp">1–1½ tsp</span>); start conservatively if unsure since you can adjust during the final boil.</p><img class="anim-pic" src="media/anim/sprinkle-s-salt-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 1 tbsp salt">
-              <div class="step-caption-quote">On-screen caption: “1 TBPS SALT”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="16" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=108" target="_blank" rel="noopener">YouTube @ 1:48 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 17 -->
-        <article class="step-node" data-step="17" id="step-17">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 17</span>
-                
-                <span class="station-pill station-stove">✨ Spice</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> turmeric powder (हल्दी)</h3>
-              <p class="step-desc">Add <strong>turmeric powder</strong> (caption: <em>TURMARIC 1 TBPS</em>; visually <span data-qty="1" data-sing="small masala spoon" data-plur="small masala spoons">1 small मसाला spoon</span> / ~<span data-range="0.5,1" data-sing="tsp" data-plur="tsp">½–1 tsp</span>) for signature golden color and earthy warmth.</p><img class="anim-pic" src="media/anim/sprinkle-s-spice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 1 tbsp turmeric powder">
-              <div class="step-caption-quote">On-screen caption: “TURMARIC 1 TBPS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="17" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=111" target="_blank" rel="noopener">YouTube @ 1:51 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 18 -->
-        <article class="step-node" data-step="18" id="step-18">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 18</span>
-                
-                <span class="station-pill station-stove">🌶️ Spice</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="1" data-sing="tbsp" data-plur="tbsp">1 tbsp</span> red chili powder (लाल मिर्च पाउडर)</h3>
-              <p class="step-desc">Add <strong>red chili powder</strong> (caption: <em>CHILI POWDER 1 TBPS</em>; visually <span data-qty="1" data-sing="small masala spoon" data-plur="small masala spoons">1 small मसाला spoon</span> / ~<span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span>; adjust to your preferred spice level since <span data-qty="2" data-sing="green chili is" data-plur="green chilies are">2 green chilies are</span> already in the pot).</p><img class="anim-pic" src="media/anim/sprinkle-s-spice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 1 tbsp red chili powder">
-              <div class="step-caption-quote">On-screen caption: “CHILI POWDER 1 TBPS”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="18" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=115" target="_blank" rel="noopener">YouTube @ 1:55 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 19 -->
-        <article class="step-node" data-step="19" id="step-19">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 19</span>
-                
-                <span class="station-pill station-stove">🥄 Dissolve Spices</span>
-              </div>
-              <h3 class="step-title">Mix well so all spices blend in (मसाले अच्छे से मिलाओ)</h3>
-              <p class="step-desc">Stir vigorously with the stainless steel cooking spoon so the salt, turmeric, and chili powder disperse evenly with no dry clumps floating on top.</p><img class="anim-pic" src="media/anim/stir-s-spice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Mix well so all spices blend in">
-              <div class="step-cue"><strong>Visual Cue:</strong> The water turns an even bright yellow-orange color with no dry spice lumps floating on top.</div>
-              <div class="step-caption-quote">On-screen caption: “MIX WELL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="19" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=119" target="_blank" rel="noopener">YouTube @ 1:59 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 20 -->
-        <article class="step-node" data-step="20" id="step-20">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 20</span>
-                
-                <span class="station-pill station-pressure">🔒 Seal Cooker</span>
-              </div>
-              <h3 class="step-title">Put lid on cooker &amp; lock it tight (ढक्कन बंद करो)</h3>
-              <p class="step-desc">Ensure the rubber gasket is seated cleanly and the whistle/weight valve is on. Place the lid onto the cooker rim and twist the handle until securely locked.</p><img class="anim-pic" src="media/anim/cooker-s-x-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Put lid on cooker &amp; lock it tight">
-              <div class="step-caption-quote">On-screen caption: “COVER IT”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="20" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=125" target="_blank" rel="noopener">YouTube @ 2:05 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- ================= PHASE 4 / PARALLEL BLOCK 2 ================= -->
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-        <div class="phase-banner" id="phase-4">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 4 · Cook for 2 Whistles (2 सीटी) + Side Prep <span class="phase-time">2:15 – 2:31</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="parallel-block" id="parallel-2">
-          <div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
-          <div class="parallel-header-badge">⚡ Happening Together 2 · Wait for 2 Whistles (सीटी) &amp; Steam Out While Preparing Next Items (~10–12 मिनट)</div>
-          <svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="239,46 251,46 245,54" fill="#c2410c" />
-            <polygon points="749,46 761,46 755,54" fill="#1d4ed8" />
-          </svg>
-
-          <div class="parallel-lanes">
-            <!-- Left Lane: Pressure Cooking + Depressurizing -->
-            <div class="lane lane-stove">
-              <div class="lane-title">
-                <span>🔥 Lane A · Stove / Pressure Cooker</span>
-                <span class="lane-sync">2:15 – 2:31</span>
-              </div>
-
-              <!-- STEP 21 -->
-              <article class="step-node" data-step="21" id="step-21">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num">STEP 21</span>
-                      
-                      <span class="station-pill station-pressure">💨 2 Whistles (2 सीटी)</span>
-                    </div>
-                    <h3 class="step-title">Cook on gas for 2 whistles (2 सीटी आने दो)</h3>
-                    <p class="step-desc">Cook on medium-high flame until the pressure cooker releases <strong>2 full whistles</strong>, then immediately switch off the gas burner.</p><img class="anim-pic" src="media/anim/cooker-s-x-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Cook on gas for 2 whistles">
-                    <div class="step-caption-quote">On-screen caption: “2 WISALS”</div>
-                    <div class="step-actions">
-                      <label class="done-toggle"><input type="checkbox" data-step-check="21" /> Mark step done</label>
-                    </div>
-                  </div>
-                  <div class="step-media-row">
-              
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=135" target="_blank" rel="noopener">YouTube @ 2:15 ↗</a>
-                    </div>
-                  </div>
-            </div>
-          </div>
-              </article>
-
-              <div class="lane-connector">
-                <div class="lane-connector-line"></div>
-                <div class="lane-connector-arrow"></div>
-              </div>
-
-              <!-- STEP 22 -->
-              <article class="step-node" data-step="22" id="step-22">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num">STEP 22</span>
-                      
-                      <span class="station-pill station-pressure">🔓 Steam Out (भाप निकलने दो)</span>
-                    </div>
-                    <h3 class="step-title">Let steam come out on its own, check whistle &amp; open lid (भाप निकलने दो)</h3>
-                    <p class="step-desc">Wait a few minutes for the steam (भाप) to settle naturally. Gently lift the whistle (सीटी) a tiny bit with your fingers (2:26) to make sure no steam hisses out, then safely open the lid (ढक्कन) away from your face.</p><img class="anim-pic" src="media/anim/cooldown-c-x-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Let steam come out on its own, check whistle &amp; open lid">
-                    <div class="step-cue"><strong>Visual Cue:</strong> दाल and rice look fully cooked, puffy, and thick at the bottom of the cooker.</div>
-                    <div class="step-actions">
-                      <label class="done-toggle"><input type="checkbox" data-step-check="22" /> Mark step done</label>
-                    </div>
-                  </div>
-                  <div class="step-media-row">
-              
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=144" target="_blank" rel="noopener">YouTube @ 2:24 ↗</a>
-                    </div>
-                  </div>
-            </div>
-          </div>
-              </article>
-            </div>
-
-            <!-- Right Lane: Parallel Counter / Prep & Cleanup Tasks -->
-            <div class="lane lane-counter">
-              <div class="lane-title">
-                <span>🔪 Lane B · Counter &amp; Sink (In Parallel While Cooker Whistles)</span>
-                <span class="lane-sync">~10–12 min hands-free</span>
-              </div>
-
-              <!-- Parallel Task B2a -->
-              <article class="step-node" id="together-2">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num" style="background:var(--parallel);">PARALLEL B2a</span>
-                      <span class="station-pill station-counter">💧 Prep Liquid</span>
-                    </div>
-                    <h3 class="step-title">Keep <span data-qty="2" data-sing="fresh glass" data-plur="fresh glasses">2 fresh glasses</span> of water (पानी) ready</h3>
-                    <p class="step-desc">While the cooker builds pressure for 2 whistles, keep <strong><span data-qty="2" data-sing="glass" data-plur="glasses">2 glasses</span> of clean water</strong> (~<span data-ml="500">500 ml</span>) ready beside the stove (optionally warm/hot water in a kettle so Step 25 boils almost immediately!).</p><img class="anim-pic" src="media/anim/pour-c-x-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Keep 2 fresh glasses of water  ready">
-                  </div>
-                  <div class="step-media-row">
-                    
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=151" target="_blank" rel="noopener">YouTube @ 2:31 ↗</a>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-              </article>
-
-              <div class="lane-connector">
-                <div class="lane-connector-line"></div>
-                <div class="lane-connector-arrow"></div>
-              </div>
-
-              <!-- Parallel Task B2b -->
-              <article class="step-node" id="together-3">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num" style="background:var(--parallel);">PARALLEL B2b</span>
-                      <span class="station-pill station-counter">🌿 Garnish &amp; Reset</span>
-                    </div>
-                    <h3 class="step-title">Keep chopped coriander (हरा धनिया) &amp; serving bowl ready</h3>
-                    <p class="step-desc">While waiting for the steam (भाप) to release, chop fresh coriander leaves (हरा धनिया) if not done yet, keep your serving bowl ready, and quickly wash the empty bowls (कटोरियाँ).</p><img class="anim-pic" src="media/anim/ready-c-leaf-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Keep chopped coriander  &amp; serving bowl ready">
-                  </div>
-                  <div class="step-media-row">
-                    
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=190" target="_blank" rel="noopener">YouTube @ 3:10 ↗</a>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="493,45 507,45 500,54" fill="#d97706" />
-          </svg>
-        </div>
-
-        <!-- ================= PHASE 5 ================= -->
-        <div class="phase-banner" id="phase-5">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 5 · Add More Water &amp; Boil Without Lid (खुला उबालो) <span class="phase-time">2:31 – 2:57</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 23 -->
-        <article class="step-node" data-step="23" id="step-23">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 23</span>
-                
-                <span class="station-pill station-stove">💧 Thin Consistency</span>
-              </div>
-              <h3 class="step-title">Add <span data-qty="2" data-sing="more glass" data-plur="more glasses">2 more glasses</span> of water (पानी) to cooked khichdi</h3>
-              <p class="step-desc">Turn the stove back on to medium-low heat and pour <strong><span data-qty="2" data-sing="additional glass" data-plur="additional glasses">2 additional glasses</span> of water</strong> directly over the thick cooked दाल-rice base (1st glass at 2:32, 2nd glass at 2:36). This is the trick that makes khichdi soft, smooth, and creamy instead of dry and clumpy (गाढ़ा/सूखा नहीं होता).</p><img class="anim-pic" src="media/anim/pour-s-x-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add 2 more glasses of water  to cooked khichdi">
-              <div class="step-caption-quote">On-screen caption: “ADD 2 GLASS OF WATER”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="23" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=151" target="_blank" rel="noopener">YouTube @ 2:31 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 24 -->
-        <article class="step-node" data-step="24" id="step-24">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 24</span>
-                
-                <span class="station-pill station-stove">🥄 Stir &amp; Lightly Mash</span>
-              </div>
-              <h3 class="step-title">Mix well &amp; lightly mash until smooth (अच्छे से मिलाओ और हल्का मसल दो)</h3>
-              <p class="step-desc">Stir thoroughly with the stainless steel cooking spoon, pressing lightly against the sides to break up any clumps and blend the added water smoothly into the दाल and rice.</p><img class="anim-pic" src="media/anim/mash-s-dal-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Mix well &amp; lightly mash until smooth">
-              <div class="step-cue"><strong>Taste Check:</strong> Dip a clean spoon to taste for salt now before the final 1-minute boil!</div>
-              <div class="step-caption-quote">On-screen caption: “MIX WELL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="24" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=159" target="_blank" rel="noopener">YouTube @ 2:39 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- ================= PARALLEL BLOCK 3 ================= -->
-        <div class="parallel-block" id="parallel-3">
-          <div class="connector" style="height:22px;"><div class="connector-line" style="height:18px;"></div></div>
-          <div class="parallel-header-badge">⚡ Happening Together 3 · Boil for 1 Minute While Getting Serving Bowl Ready (~1 मिनट)</div>
-          <svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="239,46 251,46 245,54" fill="#c2410c" />
-            <polygon points="749,46 761,46 755,54" fill="#1d4ed8" />
-          </svg>
-
-          <div class="parallel-lanes">
-            <!-- Left Lane: 1-Minute Boil -->
-            <div class="lane lane-stove">
-              <div class="lane-title">
-                <span>🔥 Lane A · Stove / Open Simmer</span>
-                <span class="lane-sync">2:49 – 2:57</span>
-              </div>
-              <article class="step-node" data-step="25" id="step-25">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num">STEP 25</span>
-                      
-                      <span class="station-pill station-stove">🫧 Boil 1 Min (उबालो)</span>
-                    </div>
-                    <h3 class="step-title">Boil without lid for 1 minute (खुला उबालो — 1 मिनट)</h3>
-                    <p class="step-desc">Keep the cooker open (बिना ढक्कन) and let the khichdi bubble gently for <strong>1 full minute</strong> so the water blends nicely and it turns thick and creamy.</p><img class="anim-pic" src="media/anim/boil-s-dal-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Boil without lid for 1 minute">
-                    <div class="step-cue"><strong>Visual Cue:</strong> Active bubbles breaking across the surface; khichdi looks velvety and flows slowly off the spoon.</div>
-                    <div class="step-caption-quote">On-screen caption: “BOIL FOR A MINUTE”</div>
-                    <div class="step-actions">
-                      <label class="done-toggle"><input type="checkbox" data-step-check="25" /> Mark step done</label>
-                    </div>
-                  </div>
-                  <div class="step-media-row">
-              
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=169" target="_blank" rel="noopener">YouTube @ 2:49 ↗</a>
-                    </div>
-                  </div>
-            </div>
-          </div>
-              </article>
-            </div>
-
-            <!-- Right Lane: Stage Serving Station -->
-            <div class="lane lane-counter">
-              <div class="lane-title">
-                <span>🍽️ Lane B · Serving Station (In Parallel During Boil)</span>
-                <span class="lane-sync">Concurrent</span>
-              </div>
-              <article class="step-node" id="together-4">
-                <div class="step-node-inner">
-                  <div>
-                    <div class="step-meta">
-                      <span class="step-num" style="background:var(--parallel);">PARALLEL B3</span>
-                      <span class="station-pill station-counter">🍽️ Ready to Plate</span>
-                    </div>
-                    <h3 class="step-title">Keep serving bowl &amp; coriander (धनिया) right next to the gas</h3>
-                    <p class="step-desc">Place the clean <strong>white serving bowl</strong> on a heat-safe mat right next to the stove with your chopped <strong>fresh coriander leaves</strong> ready. Khichdi thickens as it cools, so immediate plating keeps it silky and hot.</p><img class="anim-pic" src="media/anim/ready-c-leaf-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Keep serving bowl &amp; coriander  right next to the gas">
-                  </div>
-                  <div class="step-media-row">
-                    
-              <div class="video-box">
-                    <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-                    <div class="video-bar">
-                      
-                      <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=177" target="_blank" rel="noopener">YouTube @ 2:57 ↗</a>
-                    </div>
-                  </div>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" />
-            <path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" />
-            <polygon points="493,45 507,45 500,54" fill="#d97706" />
-          </svg>
-        </div>
-
-        <!-- ================= PHASE 6 ================= -->
-        <div class="phase-banner" id="phase-6">
-          <div class="phase-line"></div>
-          <div class="phase-pill">Phase 6 · Put in Bowl, Add Coriander (धनिया) &amp; Serve <span class="phase-time">2:57 – 3:19</span></div>
-          <div class="phase-line"></div>
-        </div>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 26 -->
-        <article class="step-node" data-step="26" id="step-26">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num">STEP 26</span>
-                
-                <span class="station-pill station-serve">🍽️ Plating</span>
-              </div>
-              <h3 class="step-title">Turn off gas &amp; scoop hot khichdi into bowl (परोसने के बाउल में निकालो)</h3>
-              <p class="step-desc">Switch off the burner and ladle the steaming, creamy मूंग दाल Khichdi scoop by scoop into the white serving bowl using the stainless steel serving spoon.</p><img class="anim-pic" src="media/anim/serve-c-dal-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Turn off gas &amp; scoop hot khichdi into bowl">
-              <div class="step-caption-quote">On-screen caption: “TRANSFER INTO BOWL”</div>
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="26" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=177" target="_blank" rel="noopener">YouTube @ 2:57 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-        <div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div>
-
-        <!-- STEP 27 -->
-        <article class="step-node" data-step="27" id="step-27" style="border-color: var(--herb-border);">
-          <div class="step-node-inner">
-            <div>
-              <div class="step-meta">
-                <span class="step-num" style="background:var(--herb);">STEP 27 · FINISH</span>
-                
-                <span class="station-pill station-prep">🌿 Top with धनिया &amp; Serve</span>
-              </div>
-              <h3 class="step-title">Sprinkle fresh coriander (हरा धनिया) on top &amp; serve hot (गरम-गरम परोसो)</h3>
-              <p class="step-desc">Sprinkle fresh chopped <strong>coriander leaves (हरा धनिया)</strong> on top and serve hot! Tastes great plain or with a spoon of desi घी, पापड़, curd (दही), or pickle (अचार).</p><img class="anim-pic" src="media/anim/sprinkle-c-leaf-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Sprinkle fresh coriander  on top &amp; serve hot">
-              <div class="step-actions">
-                <label class="done-toggle"><input type="checkbox" data-step-check="27" /> Mark step done</label>
-              </div>
-            </div>
-            <div class="step-media-row">
-              
-              <div class="video-box">
-              <div class="no-embed">This channel does not let its videos play on other sites. The button opens this exact second on YouTube.</div>
-              <div class="video-bar">
-                
-                <a class="yt-ext" href="https://youtu.be/5hIYdnIerJg?t=190" target="_blank" rel="noopener">YouTube @ 3:10 ↗</a>
-              </div>
-            </div>
-            </div>
-          </div>
-        </article>
-
-      </div><!-- /.flowchart -->
-    </section>
-
-    <footer class="footer">
-      Steps and times follow the video
-      <a href="https://www.youtube.com/watch?v=5hIYdnIerJg" target="_blank" rel="noopener">Simple and Tasty Dal Khichadi Recipe — Shri Mahalakshami Kitchen</a>.
-      Tip: Checkboxes save automatically in your browser so you can pick up right where you left off.
-    </footer>
-
+</style><div class="flow-overview glance"><h3>All 16 steps at a glance</h3><p class="glance-key">Go from 1 to 16. Tap a step to open it. 🔥 means it is done on the gas.</p><div class="glance-long"><div class="glance-part"><h4>Wash the rice and दाल</h4><a href="#step-1"><span class="glance-n">1</span><span class="glance-t">Measure the rice and मूंग दाल</span></a><a href="#step-2"><span class="glance-n">2</span><span class="glance-t">Wash the rice and दाल</span></a><div class="glance-also"><p>At the same time, while step 2 is going on:</p><a href="#together-1"><span class="glance-n" aria-hidden="true">+</span><span class="glance-t">Cut the vegetables</span></a></div></div><div class="glance-part"><h4>Make the मसाला</h4><a href="#step-3"><span class="glance-n">3</span><span class="glance-t">Heat the oil with हींग and cumin</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-4"><span class="glance-n">4</span><span class="glance-t">Fry the ginger and garlic</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-5"><span class="glance-n">5</span><span class="glance-t">Fry the onions</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-6"><span class="glance-n">6</span><span class="glance-t">Add the tomato and green chilli</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-7"><span class="glance-n">7</span><span class="glance-t">Add the potatoes and peas</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-8"><span class="glance-n">8</span><span class="glance-t">Add the spices</span><span title="On the gas" aria-label="on the gas">🔥</span></a></div><div class="glance-part"><h4>Cook in the pressure cooker</h4><a href="#step-9"><span class="glance-n">9</span><span class="glance-t">Add the rice and दाल</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-10"><span class="glance-n">10</span><span class="glance-t">Pour in the water and salt</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-11"><span class="glance-n">11</span><span class="glance-t">Close and cook for 4 whistles</span><span title="On the gas" aria-label="on the gas">🔥</span></a></div><div class="glance-part"><h4>Open the cooker</h4><a href="#step-12"><span class="glance-n">12</span><span class="glance-t">Let the steam go by itself</span></a><a href="#step-13"><span class="glance-n">13</span><span class="glance-t">Make it thinner if you like</span></a></div><div class="glance-part"><h4>तड़का on top</h4><a href="#step-14"><span class="glance-n">14</span><span class="glance-t">Heat the घी for the तड़का</span><span title="On the gas" aria-label="on the gas">🔥</span></a><a href="#step-15"><span class="glance-n">15</span><span class="glance-t">Pour the तड़का on the khichdi</span><span title="On the gas" aria-label="on the gas">🔥</span></a></div><div class="glance-part"><h4>Serve</h4><a href="#step-16"><span class="glance-n">16</span><span class="glance-t">Serve hot</span></a></div></div></div><!-- /map -->
+      <div class="flowchart"><div class="phase-banner" id="block-1"><div class="phase-line"></div><div class="phase-pill">Phase 1 · Wash the rice and दाल <span class="phase-time">0:28 – 0:57</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="1" id="step-1"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 1</span><span class="station-pill station-prep">🥣 Counter</span></div>
+<h3 class="step-title">Measure the rice and मूंग दाल</h3><p class="step-desc">Put <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> rice and <span data-qty="1" data-sing="cup" data-plur="cups">1 cup</span> मूंग दाल in a bowl.</p><img class="anim-pic" src="media/anim/add-c-rice-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Measure the rice and moong dal">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="1" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=28&amp;end=48&amp;rel=0&amp;modestbranding=1" title="Measure the rice and moong dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=28" target="_blank" rel="noopener">YouTube @ 0:28 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="parallel-block"><div class="parallel-header-badge">⚡ Do together 1 (साथ-साथ)</div>
+<svg class="fork-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M500,0 L500,24 L245,24 L245,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M500,0 L500,24 L755,24 L755,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="239,46 251,46 245,54" fill="#c2410c" /><polygon points="749,46 761,46 755,54" fill="#1d4ed8" /></svg>
+<div class="parallel-lanes"><div class="lane lane-stove"><div class="lane-title"><span>🥣 Lane A · Resting</span></div><article class="step-node" data-step="2" id="step-2"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 2</span><span class="station-pill station-prep">🥣 Counter</span></div>
+<h3 class="step-title">Wash the rice and दाल</h3><p class="step-desc">Wash well with water and drain. No soaking is needed.</p><img class="anim-pic" src="media/anim/wash-c-rice-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Wash the rice and dal">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="2" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=49&amp;end=57&amp;rel=0&amp;modestbranding=1" title="Wash the rice and dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=49" target="_blank" rel="noopener">YouTube @ 0:49 ↗</a></div></div></div></div></article></div>
+<div class="lane lane-counter"><div class="lane-title"><span>🔪 Lane B · Counter</span><span class="lane-sync">At the same time</span></div><article class="step-node" id="together-1"><div class="step-node-inner"><div><div class="step-meta"><span class="step-num" style="background:var(--parallel);">PARALLEL B1</span><span class="station-pill station-counter">⏱️ Meanwhile</span></div>
+<h3 class="step-title">Cut the vegetables</h3><p class="step-desc">Slice the onions. Chop the tomato, ginger and garlic. Peel and cube the potatoes.</p><img class="anim-pic" src="media/anim/chop-c-mix-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Cut the vegetables"></div><p class="no-clip">No clip: the video does not show this step.</p></div></article></div></div>
+<svg class="merge-svg" viewBox="0 0 1000 54" preserveAspectRatio="none" aria-hidden="true"><path d="M245,0 L245,26 L500,26 L500,54" fill="none" stroke="#c2410c" stroke-width="3" /><path d="M755,0 L755,26 L500,26 L500,54" fill="none" stroke="#1d4ed8" stroke-width="3" /><polygon points="493,45 507,45 500,54" fill="#d97706" /></svg></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-2"><div class="phase-line"></div><div class="phase-pill">Phase 2 · Make the मसाला <span class="phase-time">0:58 – 2:45</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="3" id="step-3"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 3</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Heat the oil with हींग and cumin</h3><p class="step-desc">Heat <span data-qty="4" data-sing="tbsp" data-plur="tbsp">4 tbsp</span> oil in the cooker. Add the हींग and cumin seeds.</p><img class="anim-pic" src="media/anim/stir-s-spice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Heat the oil with hing and cumin">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="3" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=58&amp;end=75&amp;rel=0&amp;modestbranding=1" title="Heat the oil with hing and cumin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=58" target="_blank" rel="noopener">YouTube @ 0:58 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="4" id="step-4"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 4</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Fry the ginger and garlic</h3><p class="step-desc">Add the chopped ginger and garlic. Fry until they smell good.</p><img class="anim-pic" src="media/anim/stir-s-garlic-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Fry the ginger and garlic">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="4" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=84&amp;end=94&amp;rel=0&amp;modestbranding=1" title="Fry the ginger and garlic" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=84" target="_blank" rel="noopener">YouTube @ 1:24 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="5" id="step-5"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 5</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Fry the onions</h3><p class="step-desc">Add the onions and curry leaves. Fry on medium heat for 3–4 minutes, until the colour starts to change.</p><img class="anim-pic" src="media/anim/stir-s-onion-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Fry the onions">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="5" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=95&amp;end=108&amp;rel=0&amp;modestbranding=1" title="Fry the onions" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=95" target="_blank" rel="noopener">YouTube @ 1:35 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="6" id="step-6"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 6</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Add the tomato and green chilli</h3><p class="step-desc">Add the chopped tomato. Break the green chilli in half and add it. Mix.</p><img class="anim-pic" src="media/anim/add-s-tomato-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add the tomato and green chilli">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="6" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=109&amp;end=129&amp;rel=0&amp;modestbranding=1" title="Add the tomato and green chilli" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=109" target="_blank" rel="noopener">YouTube @ 1:49 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="7" id="step-7"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 7</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Add the potatoes and peas</h3><p class="step-desc">Add the potato cubes and the green peas. Mix well.</p><img class="anim-pic" src="media/anim/add-s-potato-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add the potatoes and peas">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="7" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=130&amp;end=149&amp;rel=0&amp;modestbranding=1" title="Add the potatoes and peas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=130" target="_blank" rel="noopener">YouTube @ 2:10 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="8" id="step-8"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 8</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Add the spices</h3><p class="step-desc">Add the turmeric, chilli powder and गरम मसाला. Mix.</p><img class="anim-pic" src="media/anim/sprinkle-s-spice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add the spices">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="8" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=150&amp;end=165&amp;rel=0&amp;modestbranding=1" title="Add the spices" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=150" target="_blank" rel="noopener">YouTube @ 2:30 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-3"><div class="phase-line"></div><div class="phase-pill">Phase 3 · Cook in the pressure cooker <span class="phase-time">2:46 – 3:52</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="9" id="step-9"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 9</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Add the rice and दाल</h3><p class="step-desc">Add the washed rice and दाल. Stir on low to medium heat for about a minute.</p><img class="anim-pic" src="media/anim/add-s-rice-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Add the rice and dal">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="9" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=166&amp;end=179&amp;rel=0&amp;modestbranding=1" title="Add the rice and dal" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=166" target="_blank" rel="noopener">YouTube @ 2:46 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="10" id="step-10"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 10</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Pour in the water and salt</h3><p class="step-desc">Add <span data-qty="6" data-sing="cup" data-plur="cups">6 cups</span> water and salt to taste. Mix.</p><img class="anim-pic" src="media/anim/pour-s-x-water.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Pour in the water and salt">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="10" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=180&amp;end=215&amp;rel=0&amp;modestbranding=1" title="Pour in the water and salt" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=180" target="_blank" rel="noopener">YouTube @ 3:00 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="11" id="step-11"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 11</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Close and cook for 4 whistles</h3><p class="step-desc">Close the lid. Cook on medium heat for 4 whistles (सीटी), then turn off the gas.</p><img class="anim-pic" src="media/anim/cooker-s-x-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Close and cook for 4 whistles">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="11" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=216&amp;end=232&amp;rel=0&amp;modestbranding=1" title="Close and cook for 4 whistles" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=216" target="_blank" rel="noopener">YouTube @ 3:36 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-4"><div class="phase-line"></div><div class="phase-pill">Phase 4 · Open the cooker <span class="phase-time">3:53 – 4:57</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="12" id="step-12"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 12</span><span class="station-pill station-prep">🥣 Counter</span></div>
+<h3 class="step-title">Let the steam go by itself</h3><p class="step-desc">Do not open it early. When the pressure is gone, open the lid carefully.</p><img class="anim-pic" src="media/anim/steam-s-x-none.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Let the steam go by itself">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="12" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=233&amp;end=250&amp;rel=0&amp;modestbranding=1" title="Let the steam go by itself" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=233" target="_blank" rel="noopener">YouTube @ 3:53 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="13" id="step-13"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 13</span><span class="station-pill station-prep">🥣 Counter</span></div>
+<h3 class="step-title">Make it thinner if you like</h3><p class="step-desc">For thin khichdi, or if you will eat later, mix in about 1 cup of hot water. Do not use cold water.</p><img class="anim-pic" src="media/anim/stir-c-rice-oil.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Make it thinner if you like">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="13" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=270&amp;end=297&amp;rel=0&amp;modestbranding=1" title="Make it thinner if you like" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=270" target="_blank" rel="noopener">YouTube @ 4:30 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-5"><div class="phase-line"></div><div class="phase-pill">Phase 5 · तड़का on top (optional) <span class="phase-time">5:04 – 5:46</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="14" id="step-14"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 14</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Heat the घी for the तड़का</h3><p class="step-desc">Heat <span data-qty="1" data-sing="tsp" data-plur="tsp">1 tsp</span> घी in a small pan. Add the chopped garlic and curry leaves. Turn off the gas when the garlic is brown.</p><img class="anim-pic" src="media/anim/heat-s-x-ghee.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Heat the ghee for the tadka">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="14" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=304&amp;end=320&amp;rel=0&amp;modestbranding=1" title="Heat the ghee for the tadka" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=304" target="_blank" rel="noopener">YouTube @ 5:04 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="15" id="step-15"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 15</span><span class="station-pill station-stove">🔥 Stove (गैस)</span></div>
+<h3 class="step-title">Pour the तड़का on the khichdi</h3><p class="step-desc">Pour it over the khichdi. Add coriander and mix with a light hand.</p><img class="anim-pic" src="media/anim/tadka-c-leaf-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Pour the tadka on the khichdi">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="15" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=321&amp;end=346&amp;rel=0&amp;modestbranding=1" title="Pour the tadka on the khichdi" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=321" target="_blank" rel="noopener">YouTube @ 5:21 ↗</a></div></div></div></div></article><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><div class="phase-banner" id="block-6"><div class="phase-line"></div><div class="phase-pill">Phase 6 · Serve <span class="phase-time">5:50 – 6:22</span></div><div class="phase-line"></div></div><div class="connector"><div class="connector-line"></div><div class="connector-arrow"></div></div><article class="step-node" data-step="16" id="step-16"><div class="step-node-inner"><div>
+<div class="step-meta"><span class="step-num">STEP 16</span><span class="station-pill station-prep">🥣 Counter</span></div>
+<h3 class="step-title">Serve hot</h3><p class="step-desc">Put the khichdi on a plate and eat it hot.</p><img class="anim-pic" src="media/anim/serve-c-dal-dal.svg" width="320" height="180" loading="lazy" alt="Moving drawing: Serve hot">
+<div class="step-actions"><label class="done-toggle"><input type="checkbox" data-step-check="16" /> Mark step done</label></div></div>
+<div class="step-media-row"><div class="video-box"><div class="video-frame-wrap"><iframe src="https://www.youtube.com/embed/SYWtizV5oCI?start=350&amp;end=382&amp;rel=0&amp;modestbranding=1" title="Serve hot" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+<div class="video-bar"><button class="replay-btn" type="button">↺ Replay clip</button><a class="yt-ext" href="https://youtu.be/SYWtizV5oCI?t=350" target="_blank" rel="noopener">YouTube @ 5:50 ↗</a></div></div></div></div></article></div></section>
+    <section class="section"><div class="section-header"><h2 class="section-title">Where this comes from</h2></div><ul class="m-src">
+      <li>Amounts: the written ingredient list under the video by Kabita&#x27;s Kitchen. Anything marked optional or “usual” is not from the source.</li>
+      <li>Steps: written in our own words from the written method, where there is one, and from looking through still frames of the video. Clip times can be a few seconds early or late. Times and whistle counts the video does not show are the usual home method.</li>
+      <li>Video: <a href="https://www.youtube.com/watch?v=SYWtizV5oCI" target="_blank" rel="noopener">How to make perfect Dal Khichdi in pressure cooker | Dal Khichdi Recipe</a> by Kabita&#x27;s Kitchen, 19.0 million views when picked in December 2026.</li></ul></section>
+    <footer class="footer">Your ticks save in this browser.</footer>
   </main>
-
-
-  <!-- Full-size Photo / GIF Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed image preview">
-    <div class="lightbox-card">
-      <img id="lightbox-img" src="" alt="" />
-      <div class="lightbox-cap" id="lightbox-cap"></div>
-    </div>
-  </div>
-
+  <div class="lightbox" id="lightbox"><div class="lightbox-card"><img id="lightbox-img" src="data:," alt="" /><div class="lightbox-cap" id="lightbox-cap"></div></div></div>
   <script>
     (function () {
-      const STORAGE_KEY = 'khichdi-process-5hIYdnIerJg-v1';
+      const STORAGE_KEY = 'moong-dal-khichdi-SYWtizV5oCI-v2';
 
       function loadState() {
         try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
@@ -3250,12 +1700,13 @@
       // ============================================================
       // SERVING-SIZE / PEOPLE PROPORTION SCALER (Base = 2 people)
       // ============================================================
-      const BASE_PEOPLE = 2;
+      const BASE_PEOPLE = 5;
       const MIN_PEOPLE = 1;
       const MAX_PEOPLE = 20;
 
       function fmtFraction(val) {
         if (val <= 0) return '0';
+        if (val < 0.094) return 'under ⅛';
         const whole = Math.floor(val + 1e-6);
         const rem = val - whole;
         const fracs = [
@@ -3285,7 +1736,7 @@
         document.querySelectorAll('[data-qty]').forEach(el => {
           const base = parseFloat(el.dataset.qty);
           const scaled = base * mult;
-          const numStr = fmtFraction(scaled);
+          const numStr = ['g', 'ml'].includes(el.dataset.sing) ? String(Math.round(scaled)) : fmtFraction(scaled);
           const unit = unitFor(scaled, el.dataset.sing, el.dataset.plur);
           el.textContent = unit ? `${numStr} ${unit}` : numStr;
         });
@@ -3335,7 +1786,7 @@
         if (badge) {
           badge.classList.toggle('scaled', people !== BASE_PEOPLE);
           if (people === BASE_PEOPLE) badge.textContent = '1× Original Recipe';
-          else if (people === 1) badge.textContent = '0.5× Halved for 1 person';
+          else if (people === 1) badge.textContent = `${multLabel} Scaled for 1 person`;
           else badge.textContent = `${multLabel} Scaled for ${people} people`;
         }
         const statServes = document.getElementById('stat-serves');
@@ -3369,7 +1820,92 @@
       applyServings(state.people || BASE_PEOPLE, false);
       updateCounters();
     })();
+
   </script>
+<!-- loop -->
+<style>
+.loop-btn[aria-pressed="true"], .loop-btn[aria-pressed="true"]:hover { background:var(--saffron-dark, #92400e); border-color:var(--saffron-dark, #92400e); color:#fff; }
+.video-bar { flex-wrap:wrap; gap:6px; } .video-bar .yt-ext { margin-left:auto; }
+.auto-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin:0 0 16px; font-size:.9rem; color:var(--ink-muted, #665a50); }
+.auto-row .auto-btn { font-size:.9rem; padding:8px 14px; }
+</style>
+<script id="loop-clips">
+/* Clips play silently on repeat for the step in view, like a GIF. Loop repeats one clip with sound.
+   Only one clip ever plays at a time. */
+(function () {
+  const KEY = 'qvr-auto-clips', list = [];
+  let on = null, hold = null, goal = null, timer = 0, auto = !matchMedia('(prefers-reduced-motion: reduce)').matches && !(navigator.connection && navigator.connection.saveData);
+  try { const v = localStorage.getItem(KEY); if (v) auto = v === '1'; } catch (_) {}
+  const say = (f, m) => f.contentWindow && f.contentWindow.postMessage(JSON.stringify(m), 'https://www.youtube.com');
+  const cmd = (f, func, args) => say(f, { event: 'command', func: func, args: args || [] });
+  const paint = c => { const v = on === c && !c.quiet; c.btn.setAttribute('aria-pressed', v); c.btn.textContent = v ? '🔁 Loop on' : on === c ? '🔊 Loop with sound' : '🔁 Loop'; };
+  /* put a clip back to its still picture; this also stops one that was started by hand or is still loading */
+  const reset = c => { clearInterval(c.hi); c.heard = c.touched = false; if (document.activeElement === c.frame) c.frame.blur(); const u = new URL(c.frame.getAttribute('src')); u.searchParams.delete('autoplay'); u.searchParams.set('_r', Date.now()); c.frame.setAttribute('src', u.toString()); };
+  const stop = pause => { const c = on; if (!c) return; on = null; clearInterval(c.hi); if (pause) { if (c.heard && !c.touched) cmd(c.frame, 'pauseVideo'); else reset(c); } paint(c); };
+  const hush = keep => list.forEach(c => { if (c.touched && !keep(c)) { if (on === c) stop(true); else reset(c); } });
+  const touch = c => { if (c.touched) return; c.touched = true; hold = c; if (on && on !== c) stop(true); hush(x => x === c); };
+  const hello = c => { clearInterval(c.hi); let n = 0; c.heard = false; c.hi = setInterval(() => { if (c.heard || ++n > 40) return clearInterval(c.hi); say(c.frame, { event: 'listening', id: c.id, channel: 'widget' }); }, 250); };
+  const start = (c, quiet) => {
+    if (on !== c) stop(true);
+    hush(x => x === c);
+    on = c; c.quiet = quiet; paint(c); c.last = Date.now(); c.played = false;
+    if (c.heard) { cmd(c.frame, quiet ? 'mute' : 'unMute'); cmd(c.frame, 'seekTo', [c.start, true]); cmd(c.frame, 'playVideo'); return; }
+    const u = new URL(c.frame.getAttribute('src'));
+    u.searchParams.set('enablejsapi', '1'); u.searchParams.set('origin', location.origin); u.searchParams.set('autoplay', '1'); u.searchParams.set('playsinline', '1');
+    if (quiet) u.searchParams.set('mute', '1'); else u.searchParams.delete('mute');
+    u.searchParams.set('_r', Date.now()); c.frame.setAttribute('src', u.toString());
+  };
+  document.querySelectorAll('.replay-btn').forEach((rep, i) => {
+    const frame = rep.closest('.video-box') && rep.closest('.video-box').querySelector('iframe'); if (!frame) return;
+    const p = new URL(frame.getAttribute('src')).searchParams, c = { id: 'loop' + i, frame: frame, start: +p.get('start') || 0, end: +p.get('end') || 0, last: 0 };
+    c.btn = document.createElement('button'); c.btn.type = 'button'; c.btn.className = 'replay-btn loop-btn'; c.btn.title = 'Repeat this part of the video with sound'; list.push(c); paint(c);
+    rep.after(c.btn);
+    frame.addEventListener('load', () => { c.heard = false; if (on === c) hello(c); });
+    c.btn.addEventListener('click', () => { hold = c; if (on === c && !c.quiet) return stop(true); start(c, false); });
+    rep.addEventListener('click', () => { stop(on !== c); touch(c); hold = c; c.heard = false; const u = new URL(frame.getAttribute('src')); u.searchParams.delete('mute'); frame.setAttribute('src', u.toString()); }, true);
+  });
+  if (!list.length) return;
+  window.addEventListener('message', e => {
+    if (!on || e.origin !== 'https://www.youtube.com' || e.source !== on.frame.contentWindow) return;
+    let d; try { d = JSON.parse(e.data); } catch (_) { return; }
+    const c = on; c.heard = true; const s = d.info; if (!s || typeof s !== 'object') return;
+    if (s.playerState === 1) c.played = true;
+    const past = c.end && s.currentTime >= c.end - 0.15;
+    if (past || s.playerState === 0) { if (Date.now() - c.last > 1200) { c.last = Date.now(); cmd(c.frame, 'seekTo', [c.start, true]); cmd(c.frame, 'playVideo'); } }
+    else if (s.playerState === 2 && c.quiet && c.played && Date.now() - c.last > 1500) { hold = c; stop(false); } /* paused by hand */
+  });
+  /* pick the clip nearest the middle of the screen */
+  const box = c => c.frame.getBoundingClientRect();
+  const seen = c => { const r = box(c); return r.height > 0 && r.bottom > 90 && r.top < innerHeight - 40; };
+  const look = () => {
+    if (document.hidden) { if (on && on.quiet) stop(true); return; }
+    hush(seen);
+    if (hold && !seen(hold)) { if (on === hold) stop(true); hold = null; }
+    if (!auto || hold) return;
+    let best = null, d = 1e9;
+    list.forEach(c => { const r = box(c); if (!r.height || r.top < 40 || r.bottom > innerHeight + r.height * .35) return; const m = Math.abs((r.top + r.bottom) / 2 - innerHeight / 2) + r.left / 1e4; if (m < d) { d = m; best = c; } });
+    if (goal && list.some(c => goal.contains(c.frame) && seen(c))) best = list.find(c => goal.contains(c.frame));
+    if (best && best !== on) start(best, true); else if (!best && on && !seen(on)) stop(true);
+  };
+  const soon = () => { clearTimeout(timer); timer = setTimeout(look, 450); };
+  addEventListener('scroll', soon, { passive: true }); addEventListener('resize', soon); document.addEventListener('visibilitychange', soon);
+  /* a click inside a YouTube box is only visible to us as focus */
+  setInterval(() => { const f = document.activeElement; if (f && f.tagName === 'IFRAME') { const c = list.find(x => x.frame === f); if (c) touch(c); } }, 300);
+  /* Previous / Next / step list: stop the clip of the step being left */
+  document.addEventListener('qvr-step', e => { goal = e.detail; const keep = c => goal.contains(c.frame); if (on && !keep(on)) stop(true); hush(keep); if (hold && !keep(hold)) hold = null; soon(); });
+  ['wheel', 'touchmove'].forEach(n => addEventListener(n, () => { goal = null; }, { passive: true }));
+  const row = document.createElement('div'); row.className = 'auto-row';
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'replay-btn loop-btn auto-btn';
+  const t = document.createElement('span');
+  const show = () => { b.setAttribute('aria-pressed', auto); b.textContent = auto ? '🎞️ Moving clips: On' : '🎞️ Moving clips: Off'; t.textContent = auto ? 'The clip for the step you are on plays by itself, without sound.' : 'Clips play only when you tap them.'; };
+  b.addEventListener('click', () => { auto = !auto; hold = null; try { localStorage.setItem(KEY, auto ? '1' : '0'); } catch (_) {} show(); if (auto) look(); else stop(true); });
+  row.append(b, t); show();
+  const chart = document.querySelector('.flowchart'); if (chart) chart.before(row);
+  const hide = document.getElementById('toggle-videos-btn'); if (hide) hide.addEventListener('click', () => { if (document.body.classList.contains('compact-videos')) stop(true); else soon(); });
+  soon();
+})();
+</script>
+<!-- /loop -->
 <!-- nav -->
 <style>
 .step-nav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid var(--border, #e7ddd0); grid-column:1 / -1; justify-content:space-between; }
